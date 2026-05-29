@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <bool name="abc_action_bar_embed_tabs">true</bool>
-    <bool name="abc_config_actionMenuItemAllCaps">true</bool>
-    <bool name="rc_extension_history">true</bool>
-    <bool name="rc_q_storage_mode_enable">true</bool>
-    <bool name="rc_secure_shared_preferences">false</bool>
-    <bool name="rc_typing_status">true</bool>
-</resources>

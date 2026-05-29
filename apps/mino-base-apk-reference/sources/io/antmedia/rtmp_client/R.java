@@ -1,7 +1,0 @@
-package io.antmedia.rtmp_client;
-
-/* loaded from: classes2.dex */
-public final class R {
-    private R() {
-    }
-}
