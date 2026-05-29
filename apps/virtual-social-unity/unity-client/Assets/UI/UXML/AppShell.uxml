@@ -1,0 +1,306 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="app-root">
+        <ui:VisualElement class="phone-shell">
+            <ui:VisualElement class="phone-notch" />
+            <ui:VisualElement class="status-bar">
+                <ui:Label text="09:41" class="status-time" />
+                <ui:Label text="5G  92%" class="status-meta" />
+            </ui:VisualElement>
+            <ui:VisualElement name="login-screen" class="screen login-screen">
+                <ui:VisualElement class="login-layout">
+                    <ui:VisualElement class="brand-panel">
+                    <ui:Label text="Unity-first client" class="eyebrow-label" />
+                    <ui:Label name="login-hero-title" text="Virtual Social" class="hero-title" />
+                    <ui:Label
+                        name="login-hero-subtitle"
+                        text="A Unity-driven social client shell with a thin Android bridge and a clean backend boundary on top of yudao."
+                        class="hero-subtitle" />
+                    <ui:VisualElement class="stack-grid">
+                        <ui:VisualElement class="stack-card">
+                            <ui:Label text="Unity Runtime" class="stack-title" />
+                            <ui:Label text="UI, flow, state, 3D" class="stack-value" />
+                            <ui:Label text="Login state, hot update, network wrappers, UI framework, and scene experience stay in Unity." class="stack-copy" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="stack-card">
+                            <ui:Label text="Android Bridge" class="stack-title" />
+                            <ui:Label text="Native capabilities only" class="stack-value" />
+                            <ui:Label text="Login, payment, album, permission, WebView, push, and upload live behind a plugin bridge." class="stack-copy" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="stack-card">
+                            <ui:Label text="Backend" class="stack-title" />
+                            <ui:Label text="yudao-boot-mini" class="stack-value" />
+                            <ui:Label text="Token, order, upload credential, callback validation, and business APIs stay on the server." class="stack-copy" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="login-panel">
+                        <ui:Label text="Prototype Login" class="eyebrow-label" />
+                        <ui:Label text="Enter the lobby shell" class="section-title" />
+                        <ui:Label text="Pure frontend jump for now. This is the visual reference for the first Unity bootstrap scene." class="hero-subtitle compact-copy" />
+                        <ui:TextField name="login-name-input" label="Nickname" />
+                        <ui:TextField name="login-password-input" label="Password" />
+                        <ui:VisualElement class="pill-row">
+                            <ui:Label text="Frontend only" class="pill-label" />
+                            <ui:Label text="No SDK login" class="pill-label" />
+                            <ui:Label text="No backend call" class="pill-label" />
+                        </ui:VisualElement>
+                        <ui:Button name="login-submit-button" text="Enter Lobby" class="primary-button" />
+                        <ui:Button name="login-native-button" text="Mock Native Login" class="secondary-button" />
+                        <ui:Label name="login-entry-hint" text="Use any nickname. The main screen simulates a logged-in Unity home shell." class="inline-note" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="home-screen" class="screen home-screen">
+                <ui:VisualElement class="workspace-shell">
+                    <ui:VisualElement class="mobile-header">
+                        <ui:VisualElement class="brand-lockup">
+                            <ui:Label text="VS" class="brand-mark" />
+                            <ui:VisualElement>
+                                <ui:Label text="Virtual Social" class="brand-title" />
+                                <ui:Label text="Unity Shell" class="brand-caption" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:Button name="home-logout-button" text="Log Out" class="secondary-button logout-chip" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="mobile-overview">
+                        <ui:VisualElement class="profile-chip">
+                            <ui:Label name="side-avatar" text="G" class="avatar-mark" />
+                            <ui:VisualElement>
+                                <ui:Label name="side-username" text="Guest" class="brand-title" />
+                                <ui:Label text="Prototype Account" class="brand-caption" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:ScrollView class="overview-strip" mode="Horizontal">
+                            <ui:VisualElement class="tile compact-overview-card">
+                                <ui:Label text="Bridge Status" class="tile-title" />
+                                <ui:Label name="summary-bridge-status" text="Ready for native hookup" class="stack-value" />
+                                <ui:Label text="Modules are split for auth, media, pay, webview, push, and upload." class="stack-copy" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="tile compact-overview-card">
+                                <ui:Label text="Bootstrap Ping" class="tile-title" />
+                                <ui:Label name="bootstrap-server-time" text="-" class="stack-value" />
+                                <ui:Label name="bootstrap-resource-ping" text="Resource package version -" class="stack-copy" />
+                            </ui:VisualElement>
+                        </ui:ScrollView>
+                    </ui:VisualElement>
+
+                    <ui:ScrollView class="workspace-main">
+                        <ui:VisualElement class="workspace-content">
+                            <ui:VisualElement class="topbar">
+                                <ui:VisualElement class="topbar-copy">
+                                    <ui:Label text="Main screen prototype" class="eyebrow-label" />
+                                    <ui:Label name="home-greeting" text="Welcome back" class="hero-title compact-title" />
+                                    <ui:Label text="A frontend-only Unity home shell with room, message, and profile placeholders." class="hero-subtitle compact-copy" />
+                                </ui:VisualElement>
+                                <ui:VisualElement class="pill-row">
+                                    <ui:Label text="Unity UI First" class="pill-label" />
+                                    <ui:Label text="Android Bridge Thin" class="pill-label pill-warm" />
+                                    <ui:Label text="Backend Owned Business" class="pill-label" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <ui:VisualElement name="tab-home-panel" class="tab-panel">
+                                <ui:VisualElement class="home-grid">
+                                <ui:VisualElement class="tile spotlight-tile">
+                                    <ui:Label text="Now" class="tile-title" />
+                                    <ui:Label text="Lobby Pulse" class="spotlight-title" />
+                                    <ui:Label text="The first landing screen focuses on a strong room entry point, quick actions, and a clear bridge-to-backend boundary." class="spotlight-copy" />
+                                    <ui:VisualElement class="action-row">
+                                        <ui:Button text="Create Room" class="primary-inline-button" />
+                                        <ui:Button text="Browse Rooms" class="secondary-inline-button" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="metric-grid">
+                                    <ui:VisualElement class="tile metric-tile">
+                                        <ui:Label text="Friends" class="tile-title" />
+                                        <ui:Label name="metric-friends" text="12 online" class="tile-value" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="tile metric-tile">
+                                        <ui:Label text="Rooms" class="tile-title" />
+                                        <ui:Label name="metric-rooms" text="3 active" class="tile-value" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="tile metric-tile">
+                                        <ui:Label text="Unread" class="tile-title" />
+                                        <ui:Label name="metric-inbox" text="5 unread" class="tile-value" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="tile metric-tile">
+                                        <ui:Label text="Wallet" class="tile-title" />
+                                        <ui:Label name="metric-wallet" text="128 coins" class="tile-value" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="tile metric-tile">
+                                        <ui:Label text="Status" class="tile-title" />
+                                        <ui:Label name="metric-status" text="Bridge Ready" class="tile-value metric-status" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="tile wide-tile">
+                                    <ui:Label text="Quick Actions" class="tile-title" />
+                                    <ui:VisualElement class="action-grid">
+                                        <ui:Button name="action-native-login-button" text="Mock Native Login" class="secondary-inline-button action-button" />
+                                        <ui:Button name="action-ping-backend-button" text="Ping Backend" class="secondary-inline-button action-button" />
+                                        <ui:Button name="action-open-wallet-button" text="Open Wallet" class="secondary-inline-button action-button" />
+                                        <ui:Button name="action-join-room-button" text="Join Featured Room" class="secondary-inline-button action-button" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="tile wide-tile">
+                                    <ui:Label text="Action Result" class="tile-title" />
+                                    <ui:Label name="action-summary" text="Quick actions are ready for frontend-only interaction." class="stack-copy" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="tile wide-tile">
+                                    <ui:Label text="Architecture Boundary" class="tile-title" />
+                                    <ui:Label text="Unity: scene flow, UI state, hot update, network facade, and runtime presentation." class="list-line" />
+                                    <ui:Label text="Android: bridge-only plugins for auth, pay, media, permission, webview, push, and upload." class="list-line" />
+                                    <ui:Label text="yudao: token, orders, upload credentials, callbacks, and core business APIs." class="list-line" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="tile wide-tile">
+                                    <ui:Label text="Bootstrap Context" class="tile-title" />
+                                    <ui:Label name="bootstrap-environment" text="env: local-prototype" class="list-line" />
+                                    <ui:Label name="bootstrap-api-base" text="api: https://mock.virtual-social.local/app-api" class="list-line" />
+                                    <ui:Label name="bootstrap-resource-version" text="resource: mock-shell-20260529 / local-mock" class="list-line" />
+                                    <ui:Label name="bootstrap-login-channel" text="loginPath: frontend-form / device: -" class="list-line" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="tile wide-tile">
+                                    <ui:Label text="Runtime Pipeline" class="tile-title" />
+                                    <ui:Label name="runtime-entry-policy" text="entry: boot-config -> bootstrap-ping -> login-shell" class="list-line" />
+                                    <ui:Label name="runtime-first-call" text="firstCall: /client/bootstrap/ping" class="list-line" />
+                                    <ui:Label name="runtime-resource-policy" text="resourcePolicy: check-bootstrap-then-enter-shell / mock-shell-20260529" class="list-line" />
+                                    <ui:Label name="runtime-token-policy" text="network: HTTP JSON / token: guest-before-login" class="list-line" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="tile wide-tile">
+                                    <ui:Label text="Request Blueprints" class="tile-title" />
+                                    <ui:Label name="request-blueprint-1-name" text="GET /client/bootstrap/ping" class="list-line" />
+                                    <ui:Label name="request-blueprint-1-purpose" text="Bootstrap Ping: load startup constraints and resource package version" class="stack-copy" />
+                                    <ui:Label name="request-blueprint-2-name" text="POST /client/auth/login/exchange" class="list-line section-gap" />
+                                    <ui:Label name="request-blueprint-2-purpose" text="Login Exchange: exchange native or guest login result for backend session" class="stack-copy" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="tile wide-tile">
+                                    <ui:Label text="Runtime Diagnostics" class="tile-title" />
+                                    <ui:Label name="diagnostics-session-state" text="session: guest / Guest" class="list-line" />
+                                    <ui:Label name="diagnostics-bridge-mode" text="bridge: mock-dispatch / frontend-form" class="list-line" />
+                                    <ui:Label name="diagnostics-resource-mode" text="resource: local-mock / mock-shell-20260529" class="list-line" />
+                                    <ui:Label name="diagnostics-header-preview" text="Authorization: none" class="stack-copy" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="tile wide-tile">
+                                    <ui:Label text="Login Chain" class="tile-title" />
+                                    <ui:VisualElement name="login-chain-list" class="contract-chain" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement class="tile wide-tile">
+                                    <ui:Label text="Activity Feed" class="tile-title" />
+                                    <ui:VisualElement class="feed-row">
+                                        <ui:Label name="feed-tag-1" text="System" class="feed-tag" />
+                                        <ui:Label name="feed-message-1" text="Bootstrap scene, bridge contract, and UI Toolkit shell are ready for Unity Editor hookup." class="feed-message" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="feed-row">
+                                        <ui:Label name="feed-tag-2" text="Design" class="feed-tag" />
+                                        <ui:Label name="feed-message-2" text="The login flow is front-end only and can later switch to auth plugin plus backend token exchange." class="feed-message" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="feed-row">
+                                        <ui:Label name="feed-tag-3" text="SDK" class="feed-tag" />
+                                        <ui:Label name="feed-message-3" text="Native modules are reserved for commercial SDK integration instead of self-built IM or RTC logic." class="feed-message" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <ui:VisualElement name="tab-messages-panel" class="tab-panel">
+                                <ui:VisualElement class="two-column-grid">
+                                <ui:VisualElement class="tile">
+                                    <ui:Label text="Conversation List" class="tile-title" />
+                                    <ui:Label name="message-title-1" text="System Assistant" class="stack-value" />
+                                    <ui:Label name="message-summary-1" text="Bridge contract checklist is ready for the first Android callback test." class="stack-copy" />
+                                    <ui:Label name="message-title-2" text="Room Owner" class="stack-value section-gap" />
+                                    <ui:Label name="message-summary-2" text="Tonight's featured room is prepared for a Unity 3D entrance card." class="stack-copy" />
+                                    <ui:Label name="message-title-3" text="Operations" class="stack-value section-gap" />
+                                    <ui:Label name="message-summary-3" text="Push registration and upload ticket APIs still need real backend endpoints." class="stack-copy" />
+                                </ui:VisualElement>
+                                <ui:VisualElement class="tile">
+                                    <ui:Label text="Current Thread" class="tile-title" />
+                                    <ui:Label name="message-thread-title" text="System Assistant" class="spotlight-title" />
+                                    <ui:Label text="Unity handles the whole visual shell and route flow." class="chat-bubble chat-mine" />
+                                    <ui:Label text="Android only bridges native capability calls and returns callbacks." class="chat-bubble" />
+                                    <ui:Label text="Backend keeps token, order, and signed upload ownership." class="chat-bubble chat-mine" />
+                                </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <ui:VisualElement name="tab-rooms-panel" class="tab-panel">
+                                <ui:VisualElement class="room-grid">
+                                <ui:VisualElement class="tile room-card featured-room">
+                                    <ui:Label name="room-tag-1" text="Featured" class="tile-title" />
+                                    <ui:Label name="room-name-1" text="Orbit Lounge" class="spotlight-title" />
+                                    <ui:Label name="room-description-1" text="Unity-first social room with 3D entrance, featured banner, and live-seat layout placeholder." class="stack-copy" />
+                                    <ui:Label name="room-meta-1" text="128 seats | 37 online" class="room-meta" />
+                                </ui:VisualElement>
+                                <ui:VisualElement class="tile room-card">
+                                    <ui:Label name="room-tag-2" text="Casual" class="tile-title" />
+                                    <ui:Label name="room-name-2" text="Tea Table" class="spotlight-title" />
+                                    <ui:Label name="room-description-2" text="Low-pressure chat room shell for quick matching and voice entrance demo." class="stack-copy" />
+                                    <ui:Label name="room-meta-2" text="32 seats | 12 online" class="room-meta" />
+                                </ui:VisualElement>
+                                <ui:VisualElement class="tile room-card">
+                                    <ui:Label name="room-tag-3" text="Event" class="tile-title" />
+                                    <ui:Label name="room-name-3" text="Weekend Stage" class="spotlight-title" />
+                                    <ui:Label name="room-description-3" text="Reserved for performance scene, RTC switch, and premium gifting integration." class="stack-copy" />
+                                    <ui:Label name="room-meta-3" text="256 seats | 64 online" class="room-meta" />
+                                </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+
+                            <ui:VisualElement name="tab-profile-panel" class="tab-panel">
+                                <ui:VisualElement class="two-column-grid">
+                                <ui:VisualElement class="tile">
+                                    <ui:Label text="Profile Summary" class="tile-title" />
+                                    <ui:Label name="profile-username" text="Guest" class="spotlight-title" />
+                                    <ui:VisualElement class="action-grid">
+                                        <ui:VisualElement class="stat-block">
+                                            <ui:Label name="profile-rooms-joined" text="9" class="tile-value" />
+                                            <ui:Label text="Rooms joined" class="stack-copy" />
+                                        </ui:VisualElement>
+                                        <ui:VisualElement class="stat-block">
+                                            <ui:Label name="profile-friends" text="18" class="tile-value" />
+                                            <ui:Label text="Friends" class="stack-copy" />
+                                        </ui:VisualElement>
+                                        <ui:VisualElement class="stat-block">
+                                            <ui:Label name="profile-saved-looks" text="3" class="tile-value" />
+                                            <ui:Label text="Saved looks" class="stack-copy" />
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                                <ui:VisualElement class="tile">
+                                    <ui:Label text="Delivery Roadmap" class="tile-title" />
+                                    <ui:Label text="Step 1" class="stack-value" />
+                                    <ui:Label text="Run the current login and home shell inside Unity Editor." class="stack-copy" />
+                                    <ui:Label text="Step 2" class="stack-value section-gap" />
+                                    <ui:Label text="Swap mock auth for a native login plugin plus backend token exchange." class="stack-copy" />
+                                    <ui:Label text="Step 3" class="stack-value section-gap" />
+                                    <ui:Label text="Introduce real room list and profile API payloads from yudao." class="stack-copy" />
+                                </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+
+                    <ui:VisualElement class="bottom-tabbar">
+                        <ui:Button name="tab-home-button" text="Home" class="tab-button tab-active" />
+                        <ui:Button name="tab-messages-button" text="Messages" class="tab-button" />
+                        <ui:Button name="tab-rooms-button" text="Rooms" class="tab-button" />
+                        <ui:Button name="tab-profile-button" text="Profile" class="tab-button" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="home-indicator" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

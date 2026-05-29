@@ -1,0 +1,7 @@
+{
+  "environmentName": "local-prototype",
+  "apiBaseUrl": "https://mock.virtual-social.local/app-api",
+  "resourcePackageVersion": "mock-shell-20260529",
+  "hotUpdateMode": "local-mock",
+  "nativeBridgeMode": "mock-dispatch"
+}

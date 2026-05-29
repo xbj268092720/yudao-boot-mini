@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/ll_face_guide"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="@dimen/dtf_comm_margin_size_20">
+    <TextView
+        android:textSize="@dimen/dtf_comm_normal_mid_font_size"
+        android:textColor="@color/dtf_ocr_black_text"
+        android:id="@+id/dtf_ocr_goto_liveness_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/dtf_face_name"/>
+    <TextView
+        android:textSize="@dimen/dtf_comm_normal_small_font_size"
+        android:textColor="#555555"
+        android:id="@+id/dtf_ocr_goto_liveness_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dtf_comm_margin_size_10"
+        android:text="@string/dtf_ocr_take_photo_tips"/>
+    <ImageView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/iv_liveness_guide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dtf_comm_margin_size_80"
+        android:layout_marginTop="@dimen/dtf_comm_margin_size_40"
+        android:layout_marginRight="@dimen/dtf_comm_margin_size_80"
+        android:src="@mipmap/dtf_ocr_guide_face"
+        android:scaleType="fitCenter"/>
+</LinearLayout>

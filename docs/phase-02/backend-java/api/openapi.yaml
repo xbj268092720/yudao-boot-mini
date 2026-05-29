@@ -1,0 +1,644 @@
+openapi: 3.0.3
+info:
+  title: Social Phase-02 API
+  version: "1.1.0"
+  description: >
+    Phase-02 aligned API contract for backend, app and admin-web development.
+    RTC path uses third-party SDK based mock as default, with real RTC pre-integration
+    behind feature toggle.
+servers:
+  - url: http://127.0.0.1:48080
+    description: local
+security:
+  - bearerAuth: []
+tags:
+  - name: AppRTC
+  - name: AppGift
+  - name: AppChat
+  - name: AppRoom
+  - name: AdminGift
+  - name: AdminChatAudit
+  - name: AdminRoomOperation
+paths:
+  /app-api/social/rtc/join-params:
+    get:
+      tags: [AppRTC]
+      summary: Get RTC join params
+      operationId: appGetRtcJoinParams
+      parameters:
+        - in: query
+          name: roomId
+          required: true
+          schema: { type: integer, format: int64 }
+        - in: query
+          name: scene
+          required: false
+          schema: { type: string, example: "SEAT_UP" }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultRtcJoinParamsRespVO'
+
+  /app-api/social/gifts/list:
+    get:
+      tags: [AppGift]
+      summary: List available gifts
+      operationId: appListGifts
+      parameters:
+        - in: query
+          name: roomId
+          required: false
+          schema: { type: integer, format: int64 }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultListGiftRespVO'
+
+  /app-api/social/gifts/send:
+    post:
+      tags: [AppGift]
+      summary: Send gift
+      operationId: appSendGift
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AppGiftSendReqVO'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultGiftSendRespVO'
+
+  /app-api/social/chat/send:
+    post:
+      tags: [AppChat]
+      summary: Send chat message
+      operationId: appSendChat
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AppChatSendReqVO'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultChatMessageRespVO'
+
+  /app-api/social/rooms/{roomId}/snapshot:
+    get:
+      tags: [AppRoom]
+      summary: Get room snapshot
+      operationId: appGetRoomSnapshot
+      parameters:
+        - in: path
+          name: roomId
+          required: true
+          schema: { type: integer, format: int64 }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultRoomSnapshotRespVO'
+
+  /admin-api/social/gifts/page:
+    get:
+      tags: [AdminGift]
+      summary: Page gifts
+      operationId: adminPageGifts
+      parameters:
+        - $ref: '#/components/parameters/PageNo'
+        - $ref: '#/components/parameters/PageSize'
+        - in: query
+          name: name
+          schema: { type: string }
+        - in: query
+          name: status
+          schema: { type: integer, format: int32, example: 1 }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultPageResultGiftRespVO'
+
+  /admin-api/social/gifts/create:
+    post:
+      tags: [AdminGift]
+      summary: Create gift
+      operationId: adminCreateGift
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AdminGiftCreateReqVO'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultLong'
+
+  /admin-api/social/gifts/update:
+    put:
+      tags: [AdminGift]
+      summary: Update gift
+      operationId: adminUpdateGift
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AdminGiftUpdateReqVO'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultBoolean'
+
+  /admin-api/social/gift-records/page:
+    get:
+      tags: [AdminGift]
+      summary: Page gift records
+      operationId: adminPageGiftRecords
+      parameters:
+        - $ref: '#/components/parameters/PageNo'
+        - $ref: '#/components/parameters/PageSize'
+        - in: query
+          name: roomId
+          schema: { type: integer, format: int64 }
+        - in: query
+          name: senderUserId
+          schema: { type: integer, format: int64 }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultPageResultGiftRecordRespVO'
+
+  /admin-api/social/chat-audits/page:
+    get:
+      tags: [AdminChatAudit]
+      summary: Page chat audits
+      operationId: adminPageChatAudits
+      parameters:
+        - $ref: '#/components/parameters/PageNo'
+        - $ref: '#/components/parameters/PageSize'
+        - in: query
+          name: roomId
+          schema: { type: integer, format: int64 }
+        - in: query
+          name: auditStatus
+          schema: { type: string, example: "PENDING" }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultPageResultChatAuditRespVO'
+
+  /admin-api/social/chat-audits/approve:
+    put:
+      tags: [AdminChatAudit]
+      summary: Approve chat audit
+      operationId: adminApproveChatAudit
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChatAuditApproveReqVO'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultBoolean'
+
+  /admin-api/social/chat-audits/reject:
+    put:
+      tags: [AdminChatAudit]
+      summary: Reject chat audit
+      operationId: adminRejectChatAudit
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChatAuditRejectReqVO'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultBoolean'
+
+  /admin-api/social/rooms/close:
+    put:
+      tags: [AdminRoomOperation]
+      summary: Close room
+      operationId: adminCloseRoom
+      parameters:
+        - in: query
+          name: roomId
+          required: true
+          schema: { type: integer, format: int64 }
+        - in: query
+          name: reason
+          required: false
+          schema: { type: string, example: "CLOSED_BY_ADMIN" }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultBoolean'
+
+  /admin-api/social/rooms/kick-user:
+    put:
+      tags: [AdminRoomOperation]
+      summary: Kick user from room
+      operationId: adminKickUser
+      parameters:
+        - in: query
+          name: roomId
+          required: true
+          schema: { type: integer, format: int64 }
+        - in: query
+          name: userId
+          required: true
+          schema: { type: integer, format: int64 }
+        - in: query
+          name: reason
+          required: false
+          schema: { type: string, example: "KICK_OUT" }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultBoolean'
+
+  /admin-api/social/rooms/lock-seat:
+    put:
+      tags: [AdminRoomOperation]
+      summary: Lock seat
+      operationId: adminLockSeat
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RoomLockSeatReqVO'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultBoolean'
+
+  /admin-api/social/rooms/force-mute:
+    put:
+      tags: [AdminRoomOperation]
+      summary: Force mute seat occupant
+      operationId: adminForceMute
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RoomForceMuteReqVO'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommonResultBoolean'
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  parameters:
+    PageNo:
+      in: query
+      name: pageNo
+      required: false
+      schema:
+        type: integer
+        format: int32
+        default: 1
+    PageSize:
+      in: query
+      name: pageSize
+      required: false
+      schema:
+        type: integer
+        format: int32
+        default: 10
+  schemas:
+    CommonResultBoolean:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string, example: "" }
+        data: { type: boolean }
+
+    CommonResultLong:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string, example: "" }
+        data: { type: integer, format: int64, example: 10001 }
+
+    CommonResultRtcJoinParamsRespVO:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string }
+        data:
+          $ref: '#/components/schemas/RtcJoinParamsRespVO'
+
+    CommonResultListGiftRespVO:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string }
+        data:
+          type: array
+          items:
+            $ref: '#/components/schemas/GiftRespVO'
+
+    CommonResultGiftSendRespVO:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string }
+        data:
+          $ref: '#/components/schemas/GiftSendRespVO'
+
+    CommonResultChatMessageRespVO:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string }
+        data:
+          $ref: '#/components/schemas/ChatMessageRespVO'
+
+    CommonResultRoomSnapshotRespVO:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string }
+        data:
+          $ref: '#/components/schemas/RoomSnapshotRespVO'
+
+    CommonResultPageResultGiftRespVO:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string }
+        data:
+          $ref: '#/components/schemas/PageResultGiftRespVO'
+
+    CommonResultPageResultGiftRecordRespVO:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string }
+        data:
+          $ref: '#/components/schemas/PageResultGiftRecordRespVO'
+
+    CommonResultPageResultChatAuditRespVO:
+      type: object
+      properties:
+        code: { type: integer, format: int32, example: 0 }
+        msg: { type: string }
+        data:
+          $ref: '#/components/schemas/PageResultChatAuditRespVO'
+
+    RtcJoinParamsRespVO:
+      type: object
+      properties:
+        vendor: { type: string, example: "ZEGO" }
+        appId: { type: string, example: "mock-zego-appid" }
+        roomId: { type: string, example: "social-room-1001" }
+        userId: { type: string, example: "10001" }
+        userName: { type: string, example: "测试用户" }
+        token: { type: string, example: "rtc-token" }
+        mock: { type: boolean, example: true }
+        expireAt: { type: integer, format: int64, example: 1778835600000 }
+
+    GiftRespVO:
+      type: object
+      properties:
+        id: { type: integer, format: int64, example: 1 }
+        name: { type: string, example: "测试玫瑰" }
+        giftCode: { type: string, example: "test_rose" }
+        priceCent: { type: integer, format: int64, example: 100 }
+        effectKey: { type: string, example: "rose_fx" }
+        status: { type: integer, format: int32, example: 1 }
+
+    AppGiftSendReqVO:
+      type: object
+      required: [roomId, giftCode, giftCount]
+      properties:
+        roomId: { type: integer, format: int64, example: 1001 }
+        receiverUserId: { type: integer, format: int64, example: 10002 }
+        giftCode: { type: string, example: "test_rose" }
+        giftCount: { type: integer, format: int32, example: 1 }
+        dedupeKey: { type: string, example: "gift-1001-10001-171000000001" }
+
+    GiftSendRespVO:
+      type: object
+      properties:
+        eventId: { type: integer, format: int64, example: 90001 }
+        roomId: { type: integer, format: int64, example: 1001 }
+        senderUserId: { type: integer, format: int64, example: 10001 }
+        receiverUserId: { type: integer, format: int64, example: 10002 }
+        giftCode: { type: string, example: "test_rose" }
+        giftCount: { type: integer, format: int32, example: 1 }
+        serverTime: { type: integer, format: int64, example: 1778832000000 }
+        version: { type: integer, format: int64, example: 1025 }
+
+    AppChatSendReqVO:
+      type: object
+      required: [roomId, content]
+      properties:
+        roomId: { type: integer, format: int64, example: 1001 }
+        content: { type: string, example: "大家晚上好" }
+        dedupeKey: { type: string, example: "chat-1001-10001-171000000001" }
+
+    ChatMessageRespVO:
+      type: object
+      properties:
+        messageId: { type: integer, format: int64, example: 70001 }
+        roomId: { type: integer, format: int64, example: 1001 }
+        senderUserId: { type: integer, format: int64, example: 10001 }
+        senderNickname: { type: string, example: "用户A" }
+        content: { type: string, example: "大家晚上好" }
+        auditStatus: { type: string, example: "PASS" }
+        serverTime: { type: integer, format: int64, example: 1778832000000 }
+
+    RoomSnapshotRespVO:
+      type: object
+      properties:
+        roomId: { type: integer, format: int64, example: 1001 }
+        roomName: { type: string, example: "星光语音房" }
+        roomStatus: { type: string, example: "ONLINE" }
+        onlineCount: { type: integer, format: int32, example: 12 }
+        version: { type: integer, format: int64, example: 1050 }
+        members:
+          type: array
+          items:
+            $ref: '#/components/schemas/RoomMemberRespVO'
+        seats:
+          type: array
+          items:
+            $ref: '#/components/schemas/RoomSeatRespVO'
+
+    RoomMemberRespVO:
+      type: object
+      properties:
+        userId: { type: integer, format: int64, example: 10001 }
+        nickname: { type: string, example: "用户A" }
+        role: { type: string, example: "AUDIENCE" }
+        joinedAt: { type: integer, format: int64, example: 1778832000000 }
+
+    RoomSeatRespVO:
+      type: object
+      properties:
+        seatNo: { type: integer, format: int32, example: 1 }
+        seatType: { type: string, example: "GUEST" }
+        status: { type: string, example: "OCCUPIED" }
+        userId: { type: integer, format: int64, example: 10001 }
+        muted: { type: boolean, example: false }
+
+    AdminGiftCreateReqVO:
+      type: object
+      required: [name, giftCode, priceCent, status]
+      properties:
+        name: { type: string, example: "测试玫瑰" }
+        giftCode: { type: string, example: "test_rose" }
+        priceCent: { type: integer, format: int64, example: 100 }
+        effectKey: { type: string, example: "rose_fx" }
+        status: { type: integer, format: int32, example: 1 }
+
+    AdminGiftUpdateReqVO:
+      allOf:
+        - $ref: '#/components/schemas/AdminGiftCreateReqVO'
+        - type: object
+          required: [id]
+          properties:
+            id: { type: integer, format: int64, example: 1 }
+
+    GiftRecordRespVO:
+      type: object
+      properties:
+        id: { type: integer, format: int64, example: 90001 }
+        roomId: { type: integer, format: int64, example: 1001 }
+        senderUserId: { type: integer, format: int64, example: 10001 }
+        receiverUserId: { type: integer, format: int64, example: 10002 }
+        giftCode: { type: string, example: "test_rose" }
+        giftCount: { type: integer, format: int32, example: 1 }
+        createTime: { type: string, format: date-time }
+
+    ChatAuditRespVO:
+      type: object
+      properties:
+        id: { type: integer, format: int64, example: 70001 }
+        roomId: { type: integer, format: int64, example: 1001 }
+        senderUserId: { type: integer, format: int64, example: 10001 }
+        content: { type: string, example: "文本内容" }
+        auditStatus: { type: string, example: "PENDING" }
+        rejectReason: { type: string, example: "敏感词" }
+        createTime: { type: string, format: date-time }
+
+    ChatAuditApproveReqVO:
+      type: object
+      required: [id]
+      properties:
+        id: { type: integer, format: int64, example: 70001 }
+
+    ChatAuditRejectReqVO:
+      type: object
+      required: [id, reason]
+      properties:
+        id: { type: integer, format: int64, example: 70001 }
+        reason: { type: string, example: "命中敏感词规则" }
+
+    RoomLockSeatReqVO:
+      type: object
+      required: [roomId, seatNo, locked]
+      properties:
+        roomId: { type: integer, format: int64, example: 1001 }
+        seatNo: { type: integer, format: int32, example: 3 }
+        locked: { type: boolean, example: true }
+        reason: { type: string, example: "VIOLATION" }
+
+    RoomForceMuteReqVO:
+      type: object
+      required: [roomId, seatNo, muted]
+      properties:
+        roomId: { type: integer, format: int64, example: 1001 }
+        seatNo: { type: integer, format: int32, example: 3 }
+        muted: { type: boolean, example: true }
+        reason: { type: string, example: "ROOM_ORDER" }
+
+    PageResultGiftRespVO:
+      type: object
+      properties:
+        total: { type: integer, format: int64, example: 20 }
+        list:
+          type: array
+          items:
+            $ref: '#/components/schemas/GiftRespVO'
+
+    PageResultGiftRecordRespVO:
+      type: object
+      properties:
+        total: { type: integer, format: int64, example: 100 }
+        list:
+          type: array
+          items:
+            $ref: '#/components/schemas/GiftRecordRespVO'
+
+    PageResultChatAuditRespVO:
+      type: object
+      properties:
+        total: { type: integer, format: int64, example: 50 }
+        list:
+          type: array
+          items:
+            $ref: '#/components/schemas/ChatAuditRespVO'

@@ -1,0 +1,12 @@
+{
+  "channel": "mock-one-key",
+  "sdkCode": "mock-sdk-auth-code",
+  "deviceId": "mock-android-id",
+  "deviceInfo": {
+    "platform": "android",
+    "appVersion": "0.1.0",
+    "osVersion": "14",
+    "brand": "Google",
+    "model": "Pixel 8"
+  }
+}

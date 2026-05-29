@@ -1,0 +1,118 @@
+﻿{
+    "loginExchange":  {
+                          "code":  0,
+                          "data":  {
+                                       "accessToken":  "demo-access-token",
+                                       "refreshToken":  "demo-refresh-token",
+                                       "expiresTime":  1717000000,
+                                       "user":  {
+                                                    "id":  10001,
+                                                    "nickname":  "guest-demo",
+                                                    "avatar":  ""
+                                                }
+                                   }
+                      },
+    "bootstrapPing":  {
+                          "code":  0,
+                          "data":  {
+                                       "serverTime":  "2026-05-29T11:00:00+08:00",
+                                       "clientMinimumVersion":  "0.1.0",
+                                       "resourcePackageVersion":  "2026-05-25-698"
+                                   }
+                      },
+    "dashboard":  {
+                      "onlineFriends":  12,
+                      "activeRooms":  3,
+                      "unreadMessages":  5,
+                      "coins":  128,
+                      "bridgeStatus":  "Bridge Ready"
+                  },
+    "bootstrapContext":  {
+                             "environmentName":  "local-prototype",
+                             "apiBaseUrl":  "https://mock.virtual-social.local/app-api",
+                             "resourcePackageVersion":  "mock-shell-20260529",
+                             "hotUpdateMode":  "local-mock",
+                             "nativeBridgeMode":  "mock-dispatch"
+                         },
+    "runtimePipeline":  {
+                            "entryPolicy":  "boot-config -\u003e bootstrap-ping -\u003e login-shell",
+                            "firstRemoteCall":  "/client/bootstrap/ping",
+                            "resourcePolicy":  "check-bootstrap-then-enter-shell / mock-shell-20260529",
+                            "networkTransport":  "HTTP JSON",
+                            "tokenPolicy":  "guest-before-login"
+                        },
+    "requestBlueprints":  [
+                              {
+                                  "name":  "Bootstrap Ping",
+                                  "method":  "GET",
+                                  "path":  "/client/bootstrap/ping",
+                                  "purpose":  "load startup constraints and resource package version"
+                              },
+                              {
+                                  "name":  "Login Exchange",
+                                  "method":  "POST",
+                                  "path":  "/client/auth/login/exchange",
+                                  "purpose":  "exchange native or guest login result for backend session"
+                              }
+                          ],
+    "diagnostics":  {
+                        "sessionState":  "guest / Guest",
+                        "bridgeMode":  "mock-dispatch / frontend-form",
+                        "resourceMode":  "local-mock / mock-shell-20260529",
+                        "networkHeaderPreview":  "Authorization: none"
+                    },
+    "actionSummary":  "Quick actions are ready for frontend-only interaction.",
+    "feed":  [
+                 {
+                     "category":  "System",
+                     "message":  "Bootstrap scene and bridge contract are ready for Unity Editor hookup."
+                 },
+                 {
+                     "category":  "Design",
+                     "message":  "Login flow is frontend-only and prepared for auth exchange integration."
+                 },
+                 {
+                     "category":  "SDK",
+                     "message":  "Android bridge modules are reserved for auth, media, pay, webview, push, and upload capabilities."
+                 }
+             ],
+    "messages":  [
+                     {
+                         "title":  "System Assistant",
+                         "summary":  "Bridge contract checklist is ready for the first Android callback test."
+                     },
+                     {
+                         "title":  "Room Owner",
+                         "summary":  "Tonight\u0027s featured room is prepared for a Unity 3D entrance card."
+                     },
+                     {
+                         "title":  "Operations",
+                         "summary":  "Push registration and upload ticket APIs still need real backend endpoints."
+                     }
+                 ],
+    "rooms":  [
+                  {
+                      "tag":  "Featured",
+                      "name":  "Orbit Lounge",
+                      "description":  "Unity-first social room with 3D entrance, featured banner, and live-seat layout placeholder.",
+                      "meta":  "128 seats | 37 online"
+                  },
+                  {
+                      "tag":  "Casual",
+                      "name":  "Tea Table",
+                      "description":  "Low-pressure chat room shell for quick matching and voice entrance demo.",
+                      "meta":  "32 seats | 12 online"
+                  },
+                  {
+                      "tag":  "Event",
+                      "name":  "Weekend Stage",
+                      "description":  "Reserved for performance scene, RTC switch, and premium gifting integration.",
+                      "meta":  "256 seats | 64 online"
+                  }
+              ],
+    "profile":  {
+                    "roomsJoined":  9,
+                    "friends":  18,
+                    "savedLooks":  3
+                }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "VirtualSocialUnity.Auth",
+  "references": [
+    "VirtualSocialUnity.Bridge",
+    "VirtualSocialUnity.Foundation",
+    "VirtualSocialUnity.Navigation"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

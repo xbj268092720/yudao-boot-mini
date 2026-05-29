@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Virtual Social Unity Prototype</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="status-bar">
+      <span class="status-time">09:41</span>
+      <span class="status-meta">5G&nbsp;&nbsp;92%</span>
+    </div>
+    <section id="login-screen" class="screen active">
+      <div class="login-layout">
+        <div class="brand-panel">
+          <p class="eyebrow">Unity-first client</p>
+          <h1>Virtual Social</h1>
+          <p class="subtitle">
+            A Unity-driven social client shell with a thin Android bridge and a clean backend boundary on top of yudao.
+          </p>
+          <div class="stack-grid">
+            <article class="stack-card">
+              <span class="stack-title">Unity Runtime</span>
+              <strong>UI, flow, state, 3D</strong>
+              <p>Login state, hot update, network wrappers, UI framework, and scene experience stay in Unity.</p>
+            </article>
+            <article class="stack-card">
+              <span class="stack-title">Android Bridge</span>
+              <strong>Native capabilities only</strong>
+              <p>Login, payment, album, permission, WebView, push, and upload live behind a plugin bridge.</p>
+            </article>
+            <article class="stack-card">
+              <span class="stack-title">Backend</span>
+              <strong>yudao-boot-mini</strong>
+              <p>Token, order, upload credential, callback validation, and business APIs stay on the server.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="login-panel">
+          <div class="panel-head">
+            <p class="eyebrow">Prototype Login</p>
+            <h2>Enter the lobby shell</h2>
+            <p class="panel-copy">Pure frontend jump for now. This is the visual reference for the first Unity bootstrap scene.</p>
+          </div>
+
+          <label class="field">
+            <span>Nickname</span>
+            <input id="login-name" type="text" placeholder="Enter any name">
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <input id="login-password" type="password" placeholder="Prototype only">
+          </label>
+
+          <div class="form-hints">
+            <span class="hint-pill">Frontend only</span>
+            <span class="hint-pill">No SDK login</span>
+            <span class="hint-pill">No backend call</span>
+          </div>
+
+          <div class="login-actions">
+            <button id="login-button" class="primary-button">Enter Lobby</button>
+            <button id="login-native-button" class="ghost-button login-alt-button">Mock Native Login</button>
+          </div>
+          <p class="note">Use any nickname. The main screen will simulate a logged-in Unity home shell.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="home-screen" class="screen">
+      <div class="workspace-shell">
+        <div class="mobile-header">
+          <div class="brand-lockup">
+            <span class="brand-mark">VS</span>
+            <div>
+              <strong>Virtual Social</strong>
+              <p>Unity Shell</p>
+            </div>
+          </div>
+          <button id="logout-button" class="ghost-button logout-chip">Log Out</button>
+        </div>
+
+        <section class="mobile-overview">
+          <div class="profile-chip">
+            <span class="avatar" id="side-avatar">G</span>
+            <div>
+              <strong id="side-username">Guest</strong>
+              <p>Prototype Account</p>
+            </div>
+          </div>
+
+          <div class="overview-strip">
+            <article class="rail-card compact">
+            <span class="card-label">Bridge Status</span>
+            <strong id="bridge-status-side">Ready for native hookup</strong>
+            <p>Modules are split for auth, media, pay, webview, push, and upload.</p>
+          </article>
+
+            <article class="rail-card compact">
+            <span class="card-label">Bootstrap Ping</span>
+            <strong id="server-time">-</strong>
+            <p id="resource-version">Resource package version -</p>
+          </article>
+          </div>
+        </section>
+
+        <main class="workspace-main">
+          <header class="topbar">
+            <div>
+              <p class="eyebrow">Main screen prototype</p>
+              <h1 id="home-greeting">Welcome back</h1>
+              <p class="subtitle compact">A frontend-only Unity home shell with room, message, and profile placeholders.</p>
+            </div>
+            <div class="status-group">
+              <span class="status-pill">Unity UI First</span>
+              <span class="status-pill warm">Android Bridge Thin</span>
+              <span class="status-pill">Backend Owned Business</span>
+            </div>
+          </header>
+
+          <section class="tab-panel active" data-panel="home">
+            <div class="home-grid">
+              <article class="tile spotlight">
+                <p class="tile-label">Now</p>
+                <h2>Lobby Pulse</h2>
+                <p>
+                  The first landing screen focuses on a strong room entry point, quick actions, and a clear bridge-to-backend boundary.
+                </p>
+                <div class="spotlight-actions">
+                  <button class="inline-button">Create Room</button>
+                  <button class="inline-button subtle">Browse Rooms</button>
+                </div>
+              </article>
+
+              <article class="tile metric">
+                <p class="tile-label">Friends</p>
+                <strong id="metric-friends">12 online</strong>
+              </article>
+              <article class="tile metric">
+                <p class="tile-label">Rooms</p>
+                <strong id="metric-rooms">3 active</strong>
+              </article>
+              <article class="tile metric">
+                <p class="tile-label">Unread</p>
+                <strong id="metric-unread">5 messages</strong>
+              </article>
+              <article class="tile metric">
+                <p class="tile-label">Wallet</p>
+                <strong id="metric-coins">128 coins</strong>
+              </article>
+              <article class="tile metric">
+                <p class="tile-label">Status</p>
+                <strong id="metric-bridge-status">Bridge Ready</strong>
+              </article>
+
+              <article class="tile wide">
+                <p class="tile-label">Quick Actions</p>
+                <div class="action-grid">
+                  <button id="action-native-login-button" class="action-button">Mock Native Login</button>
+                  <button id="action-ping-backend-button" class="action-button">Ping Backend</button>
+                  <button id="action-open-wallet-button" class="action-button">Open Wallet</button>
+                  <button id="action-join-room-button" class="action-button">Join Featured Room</button>
+                </div>
+              </article>
+
+              <article class="tile wide">
+                <p class="tile-label">Action Result</p>
+                <p id="action-summary" class="subtitle compact">Quick actions are ready for frontend-only interaction.</p>
+              </article>
+
+              <article class="tile wide">
+                <p class="tile-label">Architecture Boundary</p>
+                <div class="boundary-list">
+                  <div>
+                    <strong>Unity</strong>
+                    <span>Scene flow, UI state, hot update, network facade, and runtime presentation.</span>
+                  </div>
+                  <div>
+                    <strong>Android</strong>
+                    <span>Bridge-only plugins for auth, pay, media, permission, webview, push, and upload.</span>
+                  </div>
+                  <div>
+                    <strong>yudao</strong>
+                    <span>Token, orders, upload credentials, callbacks, and core business APIs.</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tile wide">
+                <p class="tile-label">Bootstrap Context</p>
+                <div class="boundary-list">
+                  <div>
+                    <strong id="bootstrap-environment-web">local-prototype</strong>
+                    <span id="bootstrap-api-base-web">https://mock.virtual-social.local/app-api</span>
+                  </div>
+                  <div>
+                    <strong id="bootstrap-resource-web">mock-shell-20260529</strong>
+                    <span id="bootstrap-hotupdate-web">local-mock</span>
+                  </div>
+                  <div>
+                    <strong id="bootstrap-bridge-web">mock-dispatch</strong>
+                    <span id="bootstrap-login-web">frontend-form</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tile wide">
+                <p class="tile-label">Runtime Pipeline</p>
+                <div class="boundary-list">
+                  <div>
+                    <strong id="runtime-entry-web">boot-config -> bootstrap-ping -> login-shell</strong>
+                    <span id="runtime-firstcall-web">/client/bootstrap/ping</span>
+                  </div>
+                  <div>
+                    <strong id="runtime-resource-web">check-bootstrap-then-enter-shell / mock-shell-20260529</strong>
+                    <span id="runtime-network-web">HTTP JSON</span>
+                  </div>
+                  <div>
+                    <strong id="runtime-token-web">guest-before-login</strong>
+                    <span>First phase keeps all business APIs behind Unity.</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tile wide">
+                <p class="tile-label">Request Blueprints</p>
+                <div class="boundary-list">
+                  <div>
+                    <strong id="request-blueprint-1-web">GET /client/bootstrap/ping</strong>
+                    <span id="request-blueprint-1-purpose-web">Bootstrap Ping: load startup constraints and resource package version</span>
+                  </div>
+                  <div>
+                    <strong id="request-blueprint-2-web">POST /client/auth/login/exchange</strong>
+                    <span id="request-blueprint-2-purpose-web">Login Exchange: exchange native or guest login result for backend session</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tile wide">
+                <p class="tile-label">Runtime Diagnostics</p>
+                <div class="boundary-list">
+                  <div>
+                    <strong id="diagnostics-session-web">guest / Guest</strong>
+                    <span id="diagnostics-bridge-web">mock-dispatch / frontend-form</span>
+                  </div>
+                  <div>
+                    <strong id="diagnostics-resource-web">local-mock / mock-shell-20260529</strong>
+                    <span id="diagnostics-header-web">Authorization: none</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="tile wide">
+                <p class="tile-label">Login Chain</p>
+                <div id="contract-chain" class="contract-chain"></div>
+              </article>
+
+              <article class="tile wide feed">
+                <p class="tile-label">Activity Feed</p>
+                <div id="feed-list"></div>
+              </article>
+            </div>
+          </section>
+
+          <section class="tab-panel" data-panel="messages">
+            <div class="panel-grid two-columns">
+              <article class="tile">
+                <p class="tile-label">Conversation List</p>
+                <div id="messages-list"></div>
+              </article>
+              <article class="tile">
+                <p class="tile-label">Current Thread</p>
+                <h2 id="message-thread-title">System Assistant</h2>
+                <div class="chat-bubble mine">Unity handles the whole visual shell and route flow.</div>
+                <div class="chat-bubble">Android only bridges native capability calls and returns callbacks.</div>
+                <div class="chat-bubble mine">Backend keeps token, order, and signed upload ownership.</div>
+              </article>
+            </div>
+          </section>
+
+          <section class="tab-panel" data-panel="rooms">
+            <div class="panel-grid room-grid" id="rooms-list"></div>
+          </section>
+
+          <section class="tab-panel" data-panel="profile">
+            <div class="panel-grid two-columns">
+              <article class="tile">
+                <p class="tile-label">Profile Summary</p>
+                <h2 id="profile-username">Guest</h2>
+                <div class="profile-stats">
+                  <div><strong id="profile-rooms-joined">9</strong><span>Rooms joined</span></div>
+                  <div><strong id="profile-friends">18</strong><span>Friends</span></div>
+                  <div><strong id="profile-saved-looks">3</strong><span>Saved looks</span></div>
+                </div>
+              </article>
+              <article class="tile">
+                <p class="tile-label">Delivery Roadmap</p>
+                <div class="roadmap-item">
+                  <strong>Step 1</strong>
+                  <span>Run the current login and home shell inside Unity Editor.</span>
+                </div>
+                <div class="roadmap-item">
+                  <strong>Step 2</strong>
+                  <span>Swap mock auth for a native login plugin plus backend token exchange.</span>
+                </div>
+                <div class="roadmap-item">
+                  <strong>Step 3</strong>
+                  <span>Introduce real room list and profile API payloads from yudao.</span>
+                </div>
+              </article>
+            </div>
+          </section>
+        </main>
+
+        <nav class="bottom-tabbar">
+          <button class="tab active" data-tab="home">Home</button>
+          <button class="tab" data-tab="messages">Messages</button>
+          <button class="tab" data-tab="rooms">Rooms</button>
+          <button class="tab" data-tab="profile">Profile</button>
+        </nav>
+      </div>
+    </section>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>

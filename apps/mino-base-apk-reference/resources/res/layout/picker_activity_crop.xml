@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mRoot"
+    android:background="#ffffff"
+    android:fitsSystemWindows="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <View
+        android:id="@+id/mTopView"
+        android:background="#ffffff"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"/>
+    <com.ypx.imagepicker.widget.cropimage.CropImageView
+        android:id="@+id/cropView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/mTopView"/>
+    <FrameLayout
+        android:id="@+id/mCropPanel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/mTopView"/>
+</RelativeLayout>

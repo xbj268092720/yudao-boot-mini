@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_action_bar_default_height_material">48dp</dimen>
+    <dimen name="abc_text_size_subtitle_material_toolbar">12dp</dimen>
+    <dimen name="abc_text_size_title_material_toolbar">14dp</dimen>
+    <dimen name="dtf_toyger_circle_surfaceview_height">238dp</dimen>
+    <dimen name="dtf_toyger_circle_surfaceview_width">423dp</dimen>
+    <dimen name="dtf_toyger_circle_tips_margin_top">0dp</dimen>
+    <dimen name="dtf_toyger_loading_padding_top">190dp</dimen>
+    <dimen name="dtf_toyger_near_far_main_scan_margin_top">0dp</dimen>
+    <dimen name="dtf_toyger_near_far_tip_margin_top">0dp</dimen>
+    <dimen name="dtf_toyger_toger_main_scan_frame_margin_top">50dp</dimen>
+</resources>

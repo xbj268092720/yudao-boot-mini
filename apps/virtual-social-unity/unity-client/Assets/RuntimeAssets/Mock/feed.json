@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "category": "System",
+      "message": "Bootstrap scene and bridge contract are ready for Unity Editor hookup."
+    },
+    {
+      "category": "Design",
+      "message": "Login flow is frontend-only and prepared for auth exchange integration."
+    },
+    {
+      "category": "SDK",
+      "message": "Android bridge modules are reserved for auth, media, pay, webview, push, and upload capabilities."
+    }
+  ]
+}

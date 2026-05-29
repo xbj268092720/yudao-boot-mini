@@ -1,0 +1,13 @@
+{
+  "requestId": "login-20260529-0001",
+  "method": "auth.login.oneKey",
+  "success": true,
+  "code": "0",
+  "message": "mock-login-ok",
+  "payload": {
+    "channel": "mock-one-key",
+    "sdkCode": "mock-sdk-auth-code",
+    "deviceId": "mock-android-id",
+    "echoUserName": "guest-demo"
+  }
+}

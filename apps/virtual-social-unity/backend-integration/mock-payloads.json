@@ -1,0 +1,31 @@
+{
+  "bootstrapPing": {
+    "code": 0,
+    "data": {
+      "serverTime": "2026-05-29T11:00:00+08:00",
+      "clientMinimumVersion": "0.1.0",
+      "resourcePackageVersion": "2026-05-25-698"
+    }
+  },
+  "loginExchange": {
+    "code": 0,
+    "data": {
+      "accessToken": "demo-access-token",
+      "refreshToken": "demo-refresh-token",
+      "expiresTime": 1717000000,
+      "user": {
+        "id": 10001,
+        "nickname": "guest-demo",
+        "avatar": ""
+      }
+    }
+  },
+  "imToken": {
+    "code": 0,
+    "data": {
+      "provider": "rongcloud",
+      "token": "demo-im-token",
+      "userId": "10001"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "VirtualSocialUnity.UI",
+  "references": [
+    "VirtualSocialUnity.App",
+    "VirtualSocialUnity.Auth",
+    "VirtualSocialUnity.Foundation",
+    "VirtualSocialUnity.Home",
+    "VirtualSocialUnity.Navigation",
+    "VirtualSocialUnity.Network",
+    "VirtualSocialUnity.Prototype"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

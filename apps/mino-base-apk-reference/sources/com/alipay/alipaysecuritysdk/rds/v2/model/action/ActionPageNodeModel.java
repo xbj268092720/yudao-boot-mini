@@ -1,0 +1,67 @@
+package com.alipay.alipaysecuritysdk.rds.v2.model.action;
+
+import com.alipay.alipaysecuritysdk.common.model.DynamicModel;
+import com.alipay.alipaysecuritysdk.modules.x.h;
+import com.alipay.alipaysecuritysdk.rds.v2.model.BaseNodeModel;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* loaded from: classes.dex */
+public class ActionPageNodeModel extends BaseNodeModel {
+    public static final String[] mapKeys = {"type", "pn", "cn", "et", "ad", DynamicModel.KEY_ABBR_DYNAMIC_TRACE, "seq", "num"};
+    private Map<String, Object> map = new HashMap();
+    private List<Map<String, String>> ad = new ArrayList();
+
+    public ActionPageNodeModel(String str, String str2, int i) {
+        this.map.put("type", str2);
+        this.map.put("pn", h.d(str) ? "-" : str);
+        this.map.put("cn", "-");
+        this.map.put("et", "pe");
+        this.map.put("ad", this.ad);
+        this.map.put("seq", String.valueOf(i));
+        this.map.put("num", 1);
+    }
+
+    public synchronized void addData(String str) {
+        HashMap map = new HashMap();
+        map.put("pr", str);
+        map.put(DynamicModel.KEY_ABBR_DYNAMIC_TRACE, String.valueOf(System.currentTimeMillis()));
+        this.ad.add(map);
+    }
+
+    @Override // com.alipay.alipaysecuritysdk.rds.v2.model.BaseNodeModel
+    public JSONObject buildJsonNode() throws JSONException {
+        JSONObject jSONObject = new JSONObject();
+        Map<String, Object> map = this.map;
+        map.put("num", String.valueOf(map.get("num")));
+        for (String str : mapKeys) {
+            Object obj = this.map.get(str);
+            if (obj != null && (obj instanceof String)) {
+                try {
+                    jSONObject.put(str, obj);
+                } catch (JSONException unused) {
+                }
+            } else if (obj != null && (obj instanceof BaseNodeModel)) {
+                jSONObject.put(str, ((BaseNodeModel) obj).buildJsonNode());
+            } else if (obj != null && (obj instanceof Map)) {
+                JSONObject jSONObject2 = new JSONObject();
+                Map map2 = (Map) obj;
+                for (String str2 : map2.keySet()) {
+                    jSONObject2.put(str2, map2.get(str2));
+                }
+                jSONObject.put(str, jSONObject2);
+            } else if (obj != null && (obj instanceof List)) {
+                List listSubList = (List) obj;
+                if (listSubList.size() > 20) {
+                    listSubList = listSubList.subList(listSubList.size() - 20, listSubList.size());
+                }
+                jSONObject.put(str, h.b((List<Map<String, String>>) listSubList));
+            }
+        }
+        return jSONObject;
+    }
+}

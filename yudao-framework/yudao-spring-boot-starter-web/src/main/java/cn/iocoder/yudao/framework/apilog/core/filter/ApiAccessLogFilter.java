@@ -69,7 +69,7 @@ public class ApiAccessLogFilter extends ApiRequestFilter {
         LocalDateTime beginTime = LocalDateTime.now();
         // 提前获得参数，避免 XssFilter 过滤处理
         Map<String, String> queryString = ServletUtils.getParamMap(request);
-        String requestBody = ServletUtils.isJsonRequest(request) ? ServletUtils.getBody(request) : null;
+        String requestBody = getRequestBodySafely(request);
 
         try {
             // 继续过滤器
@@ -80,6 +80,17 @@ public class ApiAccessLogFilter extends ApiRequestFilter {
             // 异常执行，记录日志
             createApiAccessLog(request, beginTime, queryString, requestBody, ex);
             throw ex;
+        }
+    }
+
+    private String getRequestBodySafely(HttpServletRequest request) {
+        if (!ServletUtils.isJsonRequest(request)) {
+            return null;
+        }
+        try {
+            return ServletUtils.getBody(request);
+        } catch (IllegalStateException ex) {
+            return "[unavailable: request body already consumed]";
         }
     }
 

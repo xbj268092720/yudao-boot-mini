@@ -1,0 +1,9 @@
+{
+  "requestId": "login-20260529-0001",
+  "method": "auth.login.oneKey",
+  "payload": {
+    "scene": "login",
+    "traceSource": "unity-client",
+    "mockUserName": "guest-demo"
+  }
+}
