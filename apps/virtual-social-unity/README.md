@@ -4,14 +4,14 @@ This is the Unity-first client workspace paired with `virtual-social-godot` and 
 
 ## Structure
 
-- `docs/`
-  Architecture, bootstrap, and integration documents.
+- `../../docs/virtual-social-unity/`
+  Shared architecture, planning, and cross-end documents.
 - `unity-client/`
-  Unity project placeholder and source scaffold.
+  Unity project placeholder, source scaffold, and Unity-specific docs.
 - `android-bridge/`
-  Android native bridge placeholder.
+  Android native bridge placeholder and Android-specific docs.
 - `backend-integration/`
-  Backend contract and mock integration notes.
+  Backend contract notes, Java templates, and backend-specific docs.
 - `prototype/`
   Browser preview for the login and home flow.
 
@@ -32,25 +32,25 @@ This is the Unity-first client workspace paired with `virtual-social-godot` and 
 - Contract samples:
   - `contracts/`
 - Phase-1 status:
-  - `docs/21-phase1-status-checklist.md`
+  - `../../docs/virtual-social-unity/21-phase1-status-checklist.md`
 - Unity landing architecture:
-  - `docs/22-unity-landing-architecture.md`
+  - `unity-client/docs/22-unity-landing-architecture.md`
 - Unity UI state boundary:
-  - `docs/23-unity-ui-state-boundary.md`
+  - `unity-client/docs/23-unity-ui-state-boundary.md`
 - Implementation entry:
-  - `docs/17-phase1-implementation-entry.md`
+  - `../../docs/virtual-social-unity/17-phase1-implementation-entry.md`
 - Bridge sample:
-  - `docs/18-phase1-bridge-call-sample.md`
+  - `android-bridge/docs/18-phase1-bridge-call-sample.md`
 - Android auth mock path:
   - `android-bridge/bridge-auth/`
 - Backend phase-1 API detail:
-  - `backend-integration/phase1-api-detail.md`
+  - `backend-integration/docs/phase1-api-detail.md`
 - Backend yudao template:
-  - `backend-integration/phase1-yudao-template.md`
+  - `backend-integration/docs/phase1-yudao-template.md`
 - Backend Java sample files:
   - `backend-integration/yudao-template/`
 - Unity editor checklist:
-  - `docs/12-editor-hookup-checklist.md`
+  - `unity-client/docs/12-editor-hookup-checklist.md`
 
 ## Immediate next step
 

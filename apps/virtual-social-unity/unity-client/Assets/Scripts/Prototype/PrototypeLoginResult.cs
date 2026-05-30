@@ -4,6 +4,7 @@ namespace VirtualSocialUnity.Prototype
     {
         public string UserName { get; set; } = "Guest";
         public string ActionMessage { get; set; } = string.Empty;
-        public string CurrentTab { get; set; } = PrototypeTabs.Home;
+        public string CurrentTab { get; set; } = PrototypeTabs.Plaza;
     }
 }
+

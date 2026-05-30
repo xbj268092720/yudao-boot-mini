@@ -79,19 +79,21 @@ namespace VirtualSocialUnity.UI
         private Label _diagnosticsResourceMode;
         private Label _diagnosticsHeaderPreview;
         private Label _actionSummary;
-        private Button _tabHomeButton;
-        private Button _tabMessagesButton;
-        private Button _tabRoomsButton;
-        private Button _tabProfileButton;
+        private Button _tabPlazaButton;
+        private Button _tabDiscoverButton;
+        private Button _tabChatButton;
+        private Button _tabNotificationsButton;
+        private Button _tabMeButton;
         private Button _actionNativeLoginButton;
         private Button _actionPingBackendButton;
         private Button _actionOpenWalletButton;
         private Button _actionJoinRoomButton;
         private VisualElement _loginChainList;
-        private VisualElement _tabHomePanel;
-        private VisualElement _tabMessagesPanel;
-        private VisualElement _tabRoomsPanel;
-        private VisualElement _tabProfilePanel;
+        private VisualElement _tabPlazaPanel;
+        private VisualElement _tabDiscoverPanel;
+        private VisualElement _tabChatPanel;
+        private VisualElement _tabNotificationsPanel;
+        private VisualElement _tabMePanel;
 
         private void Awake()
         {
@@ -172,27 +174,30 @@ namespace VirtualSocialUnity.UI
             _diagnosticsResourceMode = root.Q<Label>("diagnostics-resource-mode");
             _diagnosticsHeaderPreview = root.Q<Label>("diagnostics-header-preview");
             _actionSummary = root.Q<Label>("action-summary");
-            _tabHomeButton = root.Q<Button>("tab-home-button");
-            _tabMessagesButton = root.Q<Button>("tab-messages-button");
-            _tabRoomsButton = root.Q<Button>("tab-rooms-button");
-            _tabProfileButton = root.Q<Button>("tab-profile-button");
+            _tabPlazaButton = root.Q<Button>("tab-plaza-button");
+            _tabDiscoverButton = root.Q<Button>("tab-discover-button");
+            _tabChatButton = root.Q<Button>("tab-chat-button");
+            _tabNotificationsButton = root.Q<Button>("tab-notifications-button");
+            _tabMeButton = root.Q<Button>("tab-me-button");
             _actionNativeLoginButton = root.Q<Button>("action-native-login-button");
             _actionPingBackendButton = root.Q<Button>("action-ping-backend-button");
             _actionOpenWalletButton = root.Q<Button>("action-open-wallet-button");
             _actionJoinRoomButton = root.Q<Button>("action-join-room-button");
             _loginChainList = root.Q<VisualElement>("login-chain-list");
-            _tabHomePanel = root.Q<VisualElement>("tab-home-panel");
-            _tabMessagesPanel = root.Q<VisualElement>("tab-messages-panel");
-            _tabRoomsPanel = root.Q<VisualElement>("tab-rooms-panel");
-            _tabProfilePanel = root.Q<VisualElement>("tab-profile-panel");
+            _tabPlazaPanel = root.Q<VisualElement>("tab-plaza-panel");
+            _tabDiscoverPanel = root.Q<VisualElement>("tab-discover-panel");
+            _tabChatPanel = root.Q<VisualElement>("tab-chat-panel");
+            _tabNotificationsPanel = root.Q<VisualElement>("tab-notifications-panel");
+            _tabMePanel = root.Q<VisualElement>("tab-me-panel");
 
             root.Q<Button>("login-submit-button").clicked += HandleLogin;
             root.Q<Button>("login-native-button").clicked += HandleNativeLogin;
             root.Q<Button>("home-logout-button").clicked += HandleLogout;
-            BindTabButton(_tabHomeButton, PrototypeTabs.Home);
-            BindTabButton(_tabMessagesButton, PrototypeTabs.Messages);
-            BindTabButton(_tabRoomsButton, PrototypeTabs.Rooms);
-            BindTabButton(_tabProfileButton, PrototypeTabs.Profile);
+            BindTabButton(_tabPlazaButton, PrototypeTabs.Plaza);
+            BindTabButton(_tabDiscoverButton, PrototypeTabs.Discover);
+            BindTabButton(_tabChatButton, PrototypeTabs.Chat);
+            BindTabButton(_tabNotificationsButton, PrototypeTabs.Notifications);
+            BindTabButton(_tabMeButton, PrototypeTabs.Me);
             BindActionButton(_actionNativeLoginButton, HandleActionNativeLogin);
             BindActionButton(_actionPingBackendButton, HandleActionPingBackend);
             BindActionButton(_actionOpenWalletButton, HandleActionOpenWallet);
@@ -345,10 +350,11 @@ namespace VirtualSocialUnity.UI
 
         private void RenderTabs(string currentTab)
         {
-            SetTabState(_tabHomeButton, _tabHomePanel, PrototypeTabs.Home, currentTab);
-            SetTabState(_tabMessagesButton, _tabMessagesPanel, PrototypeTabs.Messages, currentTab);
-            SetTabState(_tabRoomsButton, _tabRoomsPanel, PrototypeTabs.Rooms, currentTab);
-            SetTabState(_tabProfileButton, _tabProfilePanel, PrototypeTabs.Profile, currentTab);
+            SetTabState(_tabPlazaButton, _tabPlazaPanel, PrototypeTabs.Plaza, currentTab);
+            SetTabState(_tabDiscoverButton, _tabDiscoverPanel, PrototypeTabs.Discover, currentTab);
+            SetTabState(_tabChatButton, _tabChatPanel, PrototypeTabs.Chat, currentTab);
+            SetTabState(_tabNotificationsButton, _tabNotificationsPanel, PrototypeTabs.Notifications, currentTab);
+            SetTabState(_tabMeButton, _tabMePanel, PrototypeTabs.Me, currentTab);
         }
 
         private void BindTabButton(Button button, string tabName)
@@ -671,3 +677,4 @@ namespace VirtualSocialUnity.UI
 
     }
 }
+

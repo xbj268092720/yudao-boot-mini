@@ -23,7 +23,7 @@ namespace VirtualSocialUnity.Prototype
             {
                 UserName = _authFlowService.Login(form),
                 ActionMessage = "Entered lobby through the frontend-only login form.",
-                CurrentTab = PrototypeTabs.Home
+                CurrentTab = PrototypeTabs.Plaza
             };
         }
 
@@ -39,7 +39,7 @@ namespace VirtualSocialUnity.Prototype
             {
                 UserName = nativeLogin.DisplayName,
                 ActionMessage = "Native login mock completed through the bridge-ready path.",
-                CurrentTab = PrototypeTabs.Home
+                CurrentTab = PrototypeTabs.Plaza
             };
         }
 
@@ -50,8 +50,9 @@ namespace VirtualSocialUnity.Prototype
             {
                 UserName = "Guest",
                 ActionMessage = "Returned to login shell and cleared the prototype session.",
-                CurrentTab = PrototypeTabs.Home
+                CurrentTab = PrototypeTabs.Plaza
             };
         }
     }
 }
+

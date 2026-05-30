@@ -45,7 +45,7 @@ namespace VirtualSocialUnity.Prototype
         public List<MessageListItemModel> Messages { get; }
         public List<RoomListItemModel> Rooms { get; }
         public ProfileSummaryModel ProfileSummary { get; }
-        public string CurrentTab { get; private set; } = PrototypeTabs.Home;
+        public string CurrentTab { get; private set; } = PrototypeTabs.Plaza;
         public string LastActionMessage { get; private set; } = "Quick actions are ready for frontend-only interaction.";
 
         public string CurrentRoute => _navigator.CurrentRoute;
@@ -121,3 +121,4 @@ namespace VirtualSocialUnity.Prototype
         }
     }
 }
+

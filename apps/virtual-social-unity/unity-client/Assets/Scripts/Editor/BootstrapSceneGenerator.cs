@@ -78,7 +78,7 @@ namespace VirtualSocialUnity.Editor
         {
             panelSettings.scaleMode = PanelScaleMode.ScaleWithScreenSize;
             panelSettings.referenceResolution = ReferenceResolution;
-            panelSettings.clearColor = PanelClearColor;
+            ConfigurePanelClear(panelSettings);
 
             var theme = AssetDatabase.LoadAssetAtPath<ThemeStyleSheet>(UssPath);
             if (theme != null)
@@ -87,6 +87,30 @@ namespace VirtualSocialUnity.Editor
             }
 
             EditorUtility.SetDirty(panelSettings);
+        }
+
+        private static void ConfigurePanelClear(PanelSettings panelSettings)
+        {
+            var serialized = new SerializedObject(panelSettings);
+
+            // Unity versions differ: clear flag/color may be stored as bool/color fields with different API surfaces.
+            var clearFlag = serialized.FindProperty("m_ClearColor");
+            if (clearFlag != null && clearFlag.propertyType == SerializedPropertyType.Boolean)
+            {
+                clearFlag.boolValue = true;
+            }
+            else if (clearFlag != null && clearFlag.propertyType == SerializedPropertyType.Color)
+            {
+                clearFlag.colorValue = PanelClearColor;
+            }
+
+            var clearColor = serialized.FindProperty("m_ColorClearValue");
+            if (clearColor != null && clearColor.propertyType == SerializedPropertyType.Color)
+            {
+                clearColor.colorValue = PanelClearColor;
+            }
+
+            serialized.ApplyModifiedPropertiesWithoutUndo();
         }
 
         private static void EnsureParentDirectory(string assetPath)

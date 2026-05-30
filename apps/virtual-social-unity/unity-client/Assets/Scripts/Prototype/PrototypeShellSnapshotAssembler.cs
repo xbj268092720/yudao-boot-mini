@@ -29,7 +29,7 @@ namespace VirtualSocialUnity.Prototype
                 UserName = resolvedUserName,
                 AvatarText = resolvedUserName.Substring(0, 1).ToUpperInvariant(),
                 Greeting = "Welcome back, " + resolvedUserName,
-                CurrentTab = string.IsNullOrWhiteSpace(currentTab) ? PrototypeTabs.Home : currentTab,
+                CurrentTab = string.IsNullOrWhiteSpace(currentTab) ? PrototypeTabs.Plaza : currentTab,
                 BootstrapPing = bootstrapPing,
                 Dashboard = dashboard,
                 FeedItems = feedItems,
@@ -42,3 +42,4 @@ namespace VirtualSocialUnity.Prototype
         }
     }
 }
+

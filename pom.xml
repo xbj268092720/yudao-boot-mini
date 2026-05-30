@@ -16,6 +16,13 @@
         <module>yudao-module-system</module>
         <module>yudao-module-infra</module>
         <module>yudao-module-social</module>
+        <module>yudao-module-social-support</module>
+        <module>yudao-module-social-client</module>
+        <module>yudao-module-social-user</module>
+        <module>yudao-module-social-room</module>
+        <module>yudao-module-social-interaction</module>
+        <module>yudao-module-social-trade</module>
+        <module>yudao-module-social-ops</module>
 <!--        <module>yudao-module-member</module>-->
 <!--        <module>yudao-module-bpm</module>-->
 <!--        <module>yudao-module-report</module>-->
