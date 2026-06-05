@@ -1,0 +1,34 @@
+﻿{
+    "source":  "Poly Haven",
+    "source_url":  "https://polyhaven.com/a/potted_plant_02",
+    "license":  "CC0",
+    "downloaded_at":  "2026-06-05T23:05:15",
+    "name":  "Potted Plant 02",
+    "description":  "Free 8K model. Realistic terracotta pot with weathered rim, textured soil, and variegated green, heart-shaped leaves with pronounced veins.",
+    "categories":  [
+                       "decorative",
+                       "plants",
+                       "potted plants",
+                       "nature"
+                   ],
+    "tags":  [
+                 "potplant",
+                 "plant",
+                 "pot",
+                 "vase",
+                 "medium",
+                 "leaf",
+                 "green",
+                 "terracotta"
+             ],
+    "downloaded_files":  [
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\potted_plant_02\\potted_plant_02.bin",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\potted_plant_02\\potted_plant_02_1k.gltf",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\potted_plant_02\\textures\\potted_plant_02_leaves_diff_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\potted_plant_02\\textures\\potted_plant_02_leaves_nor_gl_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\potted_plant_02\\textures\\potted_plant_02_leaves_rough_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\potted_plant_02\\textures\\potted_plant_02_pot_diff_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\potted_plant_02\\textures\\potted_plant_02_pot_nor_gl_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\potted_plant_02\\textures\\potted_plant_02_pot_rough_1k.jpg"
+                         ]
+}

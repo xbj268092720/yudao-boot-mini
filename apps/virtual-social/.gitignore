@@ -1,0 +1,9 @@
+godot-app/.godot/
+godot-app/logs/
+godot-app/tmp/
+godot-app/.claude/
+godot-app/.mcp.json
+android-host/.gradle/
+android-host/**/build/
+ios-host/**/DerivedData/
+ios-host/**/*.xcuserdata/

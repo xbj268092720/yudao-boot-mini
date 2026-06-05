@@ -1,0 +1,3 @@
+rootProject.name = "virtual-social-android-host"
+include(":app")
+include(":native-bridge-aar")

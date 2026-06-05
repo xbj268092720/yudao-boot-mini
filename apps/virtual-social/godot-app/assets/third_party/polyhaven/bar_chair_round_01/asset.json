@@ -1,0 +1,30 @@
+﻿{
+    "source":  "Poly Haven",
+    "source_url":  "https://polyhaven.com/a/bar_chair_round_01",
+    "license":  "CC0",
+    "downloaded_at":  "2026-06-05T23:05:12",
+    "name":  "Bar Chair Round 01",
+    "description":  "Free 4K model, vintage wooden bar stool with round seat, carved beaded trim, hexagonal legs, circular footrest and worn finish.",
+    "categories":  [
+                       "seating",
+                       "furniture"
+                   ],
+    "tags":  [
+                 "bar",
+                 "pub",
+                 "stool",
+                 "tall",
+                 "wooden",
+                 "classical",
+                 "old",
+                 "vintage",
+                 "cigar"
+             ],
+    "downloaded_files":  [
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\bar_chair_round_01\\bar_chair_round_01.bin",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\bar_chair_round_01\\bar_chair_round_01_1k.gltf",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\bar_chair_round_01\\textures\\bar_chair_round_01_arm_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\bar_chair_round_01\\textures\\bar_chair_round_01_diff_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\bar_chair_round_01\\textures\\bar_chair_round_01_nor_gl_1k.jpg"
+                         ]
+}

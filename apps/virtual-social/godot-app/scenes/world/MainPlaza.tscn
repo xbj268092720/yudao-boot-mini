@@ -1,0 +1,2867 @@
+[gd_scene format=3 uid="uid://due05d6l2oo6q"]
+
+[ext_resource type="Script" uid="uid://bcb8jh0cfbosi" path="res://src/scenes/world/MainPlazaV2.gd" id="1_t5qhm"]
+[ext_resource type="Texture2D" uid="uid://bgpcwgqs03m5" path="res://assets/third_party/polyhaven/marble_01/marble_01_diff_1k.jpg" id="2_wefbm"]
+[ext_resource type="Texture2D" uid="uid://c0cog3vyh1124" path="res://assets/third_party/polyhaven/marble_01/marble_01_nor_gl_1k.jpg" id="3_vv2kp"]
+[ext_resource type="Texture2D" uid="uid://btmd8jday2uk6" path="res://assets/third_party/polyhaven/marble_01/marble_01_rough_1k.jpg" id="4_ebtm3"]
+[ext_resource type="Texture2D" uid="uid://cs3uovnr7m5ao" path="res://assets/third_party/polyhaven/leather_white/leather_white_diff_1k.jpg" id="5_ww5oe"]
+[ext_resource type="Texture2D" uid="uid://l0c1a7sxu7wi" path="res://assets/third_party/polyhaven/leather_white/leather_white_nor_gl_1k.jpg" id="6_qr3nr"]
+[ext_resource type="Texture2D" uid="uid://t17drimq2va" path="res://assets/third_party/polyhaven/leather_white/leather_white_rough_1k.jpg" id="7_urhyj"]
+
+[sub_resource type="Environment" id="Environment_3fs2r"]
+background_mode = 1
+background_color = Color(0.08, 0.09, 0.16, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6688, 0.62119997, 0.59519994, 1)
+ambient_light_energy = 0.74
+tonemap_mode = 3
+glow_enabled = true
+glow_intensity = 0.2
+glow_bloom = 0.08
+fog_enabled = true
+fog_light_color = Color(0.5584, 0.48, 0.472, 1)
+fog_light_energy = 0.36
+fog_density = 0.008
+fog_aerial_perspective = 0.18
+adjustment_enabled = true
+adjustment_brightness = 0.9
+adjustment_contrast = 1.08
+adjustment_saturation = 1.1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dfeh7"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s1b7d"]
+albedo_color = Color(0.22, 0.22, 0.42, 1)
+metallic_specular = 0.52
+roughness = 0.82
+rim_enabled = true
+rim = 0.1052
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.7052
+
+[sub_resource type="BoxMesh" id="BoxMesh_vfroa"]
+material = SubResource("StandardMaterial3D_s1b7d")
+size = Vector3(16.5, 0.55, 16.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xt01t"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c2vpv"]
+albedo_color = Color(0.31, 0.32, 0.6, 1)
+metallic_specular = 0.52
+roughness = 0.5
+emission_enabled = true
+emission = Color(0.2, 0.65, 1, 1)
+emission_energy_multiplier = 0.1092
+rim_enabled = true
+rim = 0.15
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.43
+
+[sub_resource type="BoxMesh" id="BoxMesh_gd7nt"]
+material = SubResource("StandardMaterial3D_c2vpv")
+size = Vector3(9, 0.16, 9)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wefbm"]
+albedo_color = Color(0.46, 0.28, 0.58, 1)
+metallic_specular = 0.52
+roughness = 0.18
+emission_enabled = true
+emission = Color(0.46, 0.82, 1, 1)
+emission_energy_multiplier = 0.399
+rim_enabled = true
+rim = 0.1948
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1548
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vv2kp"]
+material = SubResource("StandardMaterial3D_wefbm")
+top_radius = 4.8
+bottom_radius = 4.8
+height = 0.08
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y5vhy"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ebtm3"]
+albedo_color = Color(0.36, 0.24, 0.52, 1)
+metallic_specular = 0.52
+roughness = 0.88
+emission_enabled = true
+emission = Color(0.42, 0.82, 1, 1)
+emission_energy_multiplier = 0.21
+rim_enabled = true
+rim = 0.0968
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.7568
+
+[sub_resource type="BoxMesh" id="BoxMesh_ww5oe"]
+material = SubResource("StandardMaterial3D_ebtm3")
+size = Vector3(5.6, 0.03, 5.6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tyj0x"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qr3nr"]
+albedo_color = Color(0.42, 0.82, 1, 1)
+metallic_specular = 0.52
+roughness = 0.12
+emission_enabled = true
+emission = Color(0.42, 0.82, 1, 1)
+emission_energy_multiplier = 0.1365
+rim_enabled = true
+rim = 0.2032
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1032
+
+[sub_resource type="BoxMesh" id="BoxMesh_urhyj"]
+material = SubResource("StandardMaterial3D_qr3nr")
+size = Vector3(5.66, 0.03, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mxwki"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dfeh7"]
+material = SubResource("StandardMaterial3D_qr3nr")
+size = Vector3(5.66, 0.03, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8my2g"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xt01t"]
+material = SubResource("StandardMaterial3D_qr3nr")
+size = Vector3(0.08, 0.03, 5.66)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0banq"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_y5vhy"]
+material = SubResource("StandardMaterial3D_qr3nr")
+size = Vector3(0.08, 0.03, 5.66)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hbn0y"]
+albedo_color = Color(0.92, 0.48, 0.78, 1)
+metallic_specular = 0.52
+roughness = 0.34
+rim_enabled = true
+rim = 0.1724
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2924
+
+[sub_resource type="BoxMesh" id="BoxMesh_tyj0x"]
+material = SubResource("StandardMaterial3D_hbn0y")
+size = Vector3(2.5, 0.4, 1.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cqxhy"]
+albedo_color = Color(0.18, 0.14, 0.35, 1)
+metallic_specular = 0.52
+roughness = 0.35
+emission_enabled = true
+emission = Color(0.34, 0.72, 1, 1)
+emission_energy_multiplier = 0.273
+rim_enabled = true
+rim = 0.171
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.301
+
+[sub_resource type="BoxMesh" id="BoxMesh_mxwki"]
+material = SubResource("StandardMaterial3D_cqxhy")
+size = Vector3(2.2, 3.8, 0.45)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_naq3i"]
+albedo_color = Color(0.5, 0.62, 0.95, 1)
+metallic_specular = 0.52
+roughness = 0.28
+emission_enabled = true
+emission = Color(0.32, 0.88, 1, 1)
+emission_energy_multiplier = 0.0588
+rim_enabled = true
+rim = 0.1808
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2408
+
+[sub_resource type="BoxMesh" id="BoxMesh_8my2g"]
+material = SubResource("StandardMaterial3D_naq3i")
+size = Vector3(2.8, 0.22, 0.85)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0banq"]
+material = SubResource("StandardMaterial3D_naq3i")
+size = Vector3(2.8, 0.22, 0.85)
+
+[sub_resource type="BoxMesh" id="BoxMesh_u7qew"]
+material = SubResource("StandardMaterial3D_naq3i")
+size = Vector3(2.8, 0.22, 0.85)
+
+[sub_resource type="BoxMesh" id="BoxMesh_epcoe"]
+material = SubResource("StandardMaterial3D_naq3i")
+size = Vector3(2.8, 0.22, 0.85)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7n2dg"]
+material = SubResource("StandardMaterial3D_naq3i")
+size = Vector3(2.8, 0.22, 0.85)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bhts0"]
+material = SubResource("StandardMaterial3D_naq3i")
+size = Vector3(2.8, 0.22, 0.85)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pfxlq"]
+albedo_color = Color(0.78, 0.46, 0.84, 1)
+metallic_specular = 0.52
+roughness = 0.32
+rim_enabled = true
+rim = 0.1752
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2752
+
+[sub_resource type="BoxMesh" id="BoxMesh_fj56g"]
+material = SubResource("StandardMaterial3D_pfxlq")
+size = Vector3(2.6, 4.3, 0.8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g805i"]
+transparency = 1
+albedo_color = Color(0.95, 0.62, 0.85, 0.86)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.98, 0.42, 0.88, 1)
+emission_energy_multiplier = 0.3864
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="BoxMesh" id="BoxMesh_2ex3v"]
+material = SubResource("StandardMaterial3D_g805i")
+size = Vector3(1.5, 2.8, 0.22)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s0fa5"]
+albedo_color = Color(0.44, 0.66, 0.96, 1)
+metallic_specular = 0.52
+roughness = 0.32
+rim_enabled = true
+rim = 0.1752
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2752
+
+[sub_resource type="BoxMesh" id="BoxMesh_lbmsu"]
+material = SubResource("StandardMaterial3D_s0fa5")
+size = Vector3(2.6, 4.3, 0.8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8kiyg"]
+transparency = 1
+albedo_color = Color(0.62, 0.95, 1, 0.86)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.42, 0.84, 1, 1)
+emission_energy_multiplier = 0.3864
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="BoxMesh" id="BoxMesh_rju4e"]
+material = SubResource("StandardMaterial3D_8kiyg")
+size = Vector3(1.5, 2.8, 0.22)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ucau"]
+albedo_color = Color(0.272, 0.238, 0.45900002, 1)
+metallic_specular = 0.52
+roughness = 0.55
+rim_enabled = true
+rim = 0.143
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.473
+
+[sub_resource type="BoxMesh" id="BoxMesh_dxyxc"]
+material = SubResource("StandardMaterial3D_1ucau")
+size = Vector3(0.75, 0.32, 0.75)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6c4gu"]
+albedo_color = Color(0.32, 0.28, 0.54, 1)
+metallic_specular = 0.52
+roughness = 0.35
+emission_enabled = true
+emission = Color(0.422, 0.388, 0.609, 1)
+emission_energy_multiplier = 0.0756
+rim_enabled = true
+rim = 0.171
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.301
+
+[sub_resource type="BoxMesh" id="BoxMesh_qs7qd"]
+material = SubResource("StandardMaterial3D_6c4gu")
+size = Vector3(0.42, 3, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fi7pt"]
+albedo_color = Color(0.3744, 0.3376, 0.5768, 1)
+metallic_specular = 0.52
+roughness = 0.28
+rim_enabled = true
+rim = 0.1808
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2408
+
+[sub_resource type="BoxMesh" id="BoxMesh_il5pi"]
+material = SubResource("StandardMaterial3D_fi7pt")
+size = Vector3(0.9, 0.24, 0.9)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wp81v"]
+albedo_color = Color(0.272, 0.238, 0.45900002, 1)
+metallic_specular = 0.52
+roughness = 0.55
+rim_enabled = true
+rim = 0.143
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.473
+
+[sub_resource type="BoxMesh" id="BoxMesh_8qr5b"]
+material = SubResource("StandardMaterial3D_wp81v")
+size = Vector3(0.75, 0.32, 0.75)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0frb8"]
+albedo_color = Color(0.32, 0.28, 0.54, 1)
+metallic_specular = 0.52
+roughness = 0.35
+emission_enabled = true
+emission = Color(0.422, 0.388, 0.609, 1)
+emission_energy_multiplier = 0.0756
+rim_enabled = true
+rim = 0.171
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.301
+
+[sub_resource type="BoxMesh" id="BoxMesh_njdtn"]
+material = SubResource("StandardMaterial3D_0frb8")
+size = Vector3(0.42, 3, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0m57e"]
+albedo_color = Color(0.3744, 0.3376, 0.5768, 1)
+metallic_specular = 0.52
+roughness = 0.28
+rim_enabled = true
+rim = 0.1808
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2408
+
+[sub_resource type="BoxMesh" id="BoxMesh_gh1ox"]
+material = SubResource("StandardMaterial3D_0m57e")
+size = Vector3(0.9, 0.24, 0.9)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ri4s8"]
+albedo_color = Color(0.272, 0.238, 0.45900002, 1)
+metallic_specular = 0.52
+roughness = 0.55
+rim_enabled = true
+rim = 0.143
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.473
+
+[sub_resource type="BoxMesh" id="BoxMesh_rqb2v"]
+material = SubResource("StandardMaterial3D_ri4s8")
+size = Vector3(0.75, 0.32, 0.75)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_logul"]
+albedo_color = Color(0.32, 0.28, 0.54, 1)
+metallic_specular = 0.52
+roughness = 0.35
+emission_enabled = true
+emission = Color(0.422, 0.388, 0.609, 1)
+emission_energy_multiplier = 0.0756
+rim_enabled = true
+rim = 0.171
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.301
+
+[sub_resource type="BoxMesh" id="BoxMesh_kd3n4"]
+material = SubResource("StandardMaterial3D_logul")
+size = Vector3(0.42, 3, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fqilt"]
+albedo_color = Color(0.3744, 0.3376, 0.5768, 1)
+metallic_specular = 0.52
+roughness = 0.28
+rim_enabled = true
+rim = 0.1808
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2408
+
+[sub_resource type="BoxMesh" id="BoxMesh_4qqbc"]
+material = SubResource("StandardMaterial3D_fqilt")
+size = Vector3(0.9, 0.24, 0.9)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cbxrf"]
+albedo_color = Color(0.272, 0.238, 0.45900002, 1)
+metallic_specular = 0.52
+roughness = 0.55
+rim_enabled = true
+rim = 0.143
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.473
+
+[sub_resource type="BoxMesh" id="BoxMesh_ep1jd"]
+material = SubResource("StandardMaterial3D_cbxrf")
+size = Vector3(0.75, 0.32, 0.75)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bucnk"]
+albedo_color = Color(0.32, 0.28, 0.54, 1)
+metallic_specular = 0.52
+roughness = 0.35
+emission_enabled = true
+emission = Color(0.422, 0.388, 0.609, 1)
+emission_energy_multiplier = 0.0756
+rim_enabled = true
+rim = 0.171
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.301
+
+[sub_resource type="BoxMesh" id="BoxMesh_ypd2h"]
+material = SubResource("StandardMaterial3D_bucnk")
+size = Vector3(0.42, 3, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rfj3c"]
+albedo_color = Color(0.3744, 0.3376, 0.5768, 1)
+metallic_specular = 0.52
+roughness = 0.28
+rim_enabled = true
+rim = 0.1808
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2408
+
+[sub_resource type="BoxMesh" id="BoxMesh_vpwgk"]
+material = SubResource("StandardMaterial3D_rfj3c")
+size = Vector3(0.9, 0.24, 0.9)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_psxmp"]
+albedo_color = Color(1, 0.72, 0.62, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(1, 0.72, 0.62, 1)
+emission_energy_multiplier = 0.42
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="SphereMesh" id="SphereMesh_bhftb"]
+material = SubResource("StandardMaterial3D_psxmp")
+radius = 0.26
+height = 0.52
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k26hp"]
+albedo_color = Color(1, 0.72, 0.62, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(1, 0.72, 0.62, 1)
+emission_energy_multiplier = 0.42
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="SphereMesh" id="SphereMesh_qclfc"]
+material = SubResource("StandardMaterial3D_k26hp")
+radius = 0.26
+height = 0.52
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u7qew"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_80wqb"]
+albedo_color = Color(0.26, 0.24, 0.48, 1)
+metallic_specular = 0.52
+roughness = 0.14
+rim_enabled = true
+rim = 0.2004
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1204
+
+[sub_resource type="BoxMesh" id="BoxMesh_3ffeq"]
+material = SubResource("StandardMaterial3D_80wqb")
+size = Vector3(10.8, 0.02, 2.6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_epcoe"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sveuq"]
+albedo_color = Color(0.44, 0.84, 1, 1)
+metallic_specular = 0.52
+roughness = 0.12
+emission_enabled = true
+emission = Color(0.44, 0.84, 1, 1)
+emission_energy_multiplier = 0.0924
+rim_enabled = true
+rim = 0.2032
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1032
+
+[sub_resource type="BoxMesh" id="BoxMesh_56t50"]
+material = SubResource("StandardMaterial3D_sveuq")
+size = Vector3(10.84, 0.02, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7n2dg"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_t6wc0"]
+material = SubResource("StandardMaterial3D_sveuq")
+size = Vector3(10.84, 0.02, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bhts0"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sxoga"]
+material = SubResource("StandardMaterial3D_sveuq")
+size = Vector3(0.08, 0.02, 2.6399999)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj56g"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0ihp6"]
+material = SubResource("StandardMaterial3D_sveuq")
+size = Vector3(0.08, 0.02, 2.6399999)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2ex3v"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cwkp5"]
+albedo_color = Color(0.34, 0.24, 0.5, 1)
+metallic_specular = 0.52
+roughness = 0.14
+rim_enabled = true
+rim = 0.2004
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1204
+
+[sub_resource type="BoxMesh" id="BoxMesh_cicx4"]
+material = SubResource("StandardMaterial3D_cwkp5")
+size = Vector3(9.6, 0.02, 2.2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lbmsu"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_65t07"]
+albedo_color = Color(1, 0.64, 0.82, 1)
+metallic_specular = 0.52
+roughness = 0.12
+emission_enabled = true
+emission = Color(1, 0.64, 0.82, 1)
+emission_energy_multiplier = 0.0924
+rim_enabled = true
+rim = 0.2032
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1032
+
+[sub_resource type="BoxMesh" id="BoxMesh_d6a8m"]
+material = SubResource("StandardMaterial3D_65t07")
+size = Vector3(9.64, 0.02, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rju4e"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_aipfo"]
+material = SubResource("StandardMaterial3D_65t07")
+size = Vector3(9.64, 0.02, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dxyxc"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8qb8n"]
+material = SubResource("StandardMaterial3D_65t07")
+size = Vector3(0.08, 0.02, 2.24)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qs7qd"]
+albedo_texture = ExtResource("2_wefbm")
+metallic_specular = 0.42
+roughness_texture = ExtResource("4_ebtm3")
+emission_enabled = true
+emission = Color(0.18, 0.24, 0.34, 1)
+emission_energy_multiplier = 0.03
+normal_enabled = true
+normal_texture = ExtResource("3_vv2kp")
+clearcoat_enabled = true
+clearcoat = 0.28
+clearcoat_roughness = 0.2
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_uxdop"]
+material = SubResource("StandardMaterial3D_65t07")
+size = Vector3(0.08, 0.02, 2.24)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nf1ts"]
+albedo_color = Color(0.42, 0.34, 0.62, 1)
+metallic_specular = 0.52
+roughness = 0.36
+rim_enabled = true
+rim = 0.1696
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3096
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_wy0mn"]
+material = SubResource("StandardMaterial3D_nf1ts")
+top_radius = 0.55
+bottom_radius = 0.55
+height = 0.34
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_54mdc"]
+albedo_color = Color(0.26, 0.18, 0.12, 1)
+metallic_specular = 0.52
+roughness = 0.92
+rim_enabled = true
+rim = 0.0912
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.7912
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_dwfci"]
+material = SubResource("StandardMaterial3D_54mdc")
+top_radius = 0.396
+bottom_radius = 0.396
+height = 0.04
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dxwd6"]
+albedo_color = Color(0.38, 0.84, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.68
+emission_enabled = true
+emission = Color(0.4296, 0.85279995, 0.8896, 1)
+emission_energy_multiplier = 0.021
+rim_enabled = true
+rim = 0.1248
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5848
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_3kyt7"]
+material = SubResource("StandardMaterial3D_dxwd6")
+radius = 0.099
+height = 0.5775
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gsa52"]
+albedo_color = Color(0.38, 0.84, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.68
+emission_enabled = true
+emission = Color(0.4296, 0.85279995, 0.8896, 1)
+emission_energy_multiplier = 0.021
+rim_enabled = true
+rim = 0.1248
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5848
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_wgo8u"]
+material = SubResource("StandardMaterial3D_gsa52")
+radius = 0.088
+height = 0.506
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r5cgw"]
+albedo_color = Color(0.4172, 0.84959996, 0.8872, 1)
+metallic_specular = 0.52
+roughness = 0.66
+emission_enabled = true
+emission = Color(0.4544, 0.8592, 0.8944, 1)
+emission_energy_multiplier = 0.021
+rim_enabled = true
+rim = 0.1276
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5676
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_0lnvc"]
+material = SubResource("StandardMaterial3D_r5cgw")
+radius = 0.077
+height = 0.451
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bu7rx"]
+albedo_color = Color(0.42, 0.34, 0.62, 1)
+metallic_specular = 0.52
+roughness = 0.36
+rim_enabled = true
+rim = 0.1696
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3096
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_k5wy0"]
+material = SubResource("StandardMaterial3D_bu7rx")
+top_radius = 0.55
+bottom_radius = 0.55
+height = 0.34
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2uyi7"]
+albedo_color = Color(0.26, 0.18, 0.12, 1)
+metallic_specular = 0.52
+roughness = 0.92
+rim_enabled = true
+rim = 0.0912
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.7912
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ymb31"]
+material = SubResource("StandardMaterial3D_2uyi7")
+top_radius = 0.396
+bottom_radius = 0.396
+height = 0.04
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_34yfw"]
+albedo_color = Color(0.38, 0.84, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.68
+emission_enabled = true
+emission = Color(0.4296, 0.85279995, 0.8896, 1)
+emission_energy_multiplier = 0.021
+rim_enabled = true
+rim = 0.1248
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5848
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_5q5f5"]
+material = SubResource("StandardMaterial3D_34yfw")
+radius = 0.099
+height = 0.5775
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_np0vf"]
+albedo_color = Color(0.38, 0.84, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.68
+emission_enabled = true
+emission = Color(0.4296, 0.85279995, 0.8896, 1)
+emission_energy_multiplier = 0.021
+rim_enabled = true
+rim = 0.1248
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5848
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_qo5uw"]
+material = SubResource("StandardMaterial3D_np0vf")
+radius = 0.088
+height = 0.506
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sy5vp"]
+albedo_color = Color(0.4172, 0.84959996, 0.8872, 1)
+metallic_specular = 0.52
+roughness = 0.66
+emission_enabled = true
+emission = Color(0.4544, 0.8592, 0.8944, 1)
+emission_energy_multiplier = 0.021
+rim_enabled = true
+rim = 0.1276
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5676
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_lxbw8"]
+material = SubResource("StandardMaterial3D_sy5vp")
+radius = 0.077
+height = 0.451
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_il5pi"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k7lyo"]
+albedo_color = Color(0.54, 0.4, 0.6, 1)
+metallic_specular = 0.52
+roughness = 0.48
+rim_enabled = true
+rim = 0.1528
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4128
+
+[sub_resource type="BoxMesh" id="BoxMesh_fgvi1"]
+material = SubResource("StandardMaterial3D_k7lyo")
+size = Vector3(2.4, 0.12, 0.72)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8qr5b"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w43ux"]
+albedo_color = Color(0.5768, 0.448, 0.632, 1)
+metallic_specular = 0.52
+roughness = 0.42
+rim_enabled = true
+rim = 0.1612
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3612
+
+[sub_resource type="BoxMesh" id="BoxMesh_hc8y8"]
+material = SubResource("StandardMaterial3D_w43ux")
+size = Vector3(2.4, 0.18, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_njdtn"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lb545"]
+albedo_color = Color(0.44280002, 0.328, 0.492, 1)
+metallic_specular = 0.52
+roughness = 0.62
+rim_enabled = true
+rim = 0.1332
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5332
+
+[sub_resource type="BoxMesh" id="BoxMesh_met63"]
+material = SubResource("StandardMaterial3D_lb545")
+size = Vector3(0.1, 0.24, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gh1ox"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hwhq6"]
+albedo_color = Color(0.44280002, 0.328, 0.492, 1)
+metallic_specular = 0.52
+roughness = 0.62
+rim_enabled = true
+rim = 0.1332
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5332
+
+[sub_resource type="BoxMesh" id="BoxMesh_fwml2"]
+material = SubResource("StandardMaterial3D_hwhq6")
+size = Vector3(0.1, 0.24, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rqb2v"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_60fex"]
+albedo_color = Color(0.54, 0.4, 0.6, 1)
+metallic_specular = 0.52
+roughness = 0.48
+rim_enabled = true
+rim = 0.1528
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4128
+
+[sub_resource type="BoxMesh" id="BoxMesh_0i8im"]
+material = SubResource("StandardMaterial3D_60fex")
+size = Vector3(2.4, 0.12, 0.72)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kd3n4"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dkbnt"]
+albedo_color = Color(0.5768, 0.448, 0.632, 1)
+metallic_specular = 0.52
+roughness = 0.42
+rim_enabled = true
+rim = 0.1612
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3612
+
+[sub_resource type="BoxMesh" id="BoxMesh_55dxj"]
+material = SubResource("StandardMaterial3D_dkbnt")
+size = Vector3(2.4, 0.18, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4qqbc"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_70qnn"]
+albedo_color = Color(0.44280002, 0.328, 0.492, 1)
+metallic_specular = 0.52
+roughness = 0.62
+rim_enabled = true
+rim = 0.1332
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5332
+
+[sub_resource type="BoxMesh" id="BoxMesh_7wli8"]
+material = SubResource("StandardMaterial3D_70qnn")
+size = Vector3(0.1, 0.24, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ep1jd"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nmsay"]
+albedo_color = Color(0.44280002, 0.328, 0.492, 1)
+metallic_specular = 0.52
+roughness = 0.62
+rim_enabled = true
+rim = 0.1332
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5332
+
+[sub_resource type="BoxMesh" id="BoxMesh_6lbd5"]
+material = SubResource("StandardMaterial3D_nmsay")
+size = Vector3(0.1, 0.24, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0pqm7"]
+albedo_color = Color(0.688, 0.432, 0.704, 1)
+metallic_specular = 0.52
+roughness = 0.54
+rim_enabled = true
+rim = 0.1444
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4644
+
+[sub_resource type="BoxMesh" id="BoxMesh_7pq83"]
+material = SubResource("StandardMaterial3D_0pqm7")
+size = Vector3(0.18, 0.9, 0.18)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6l87d"]
+albedo_color = Color(0.86, 0.54, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.18
+emission_enabled = true
+emission = Color(1, 0.72, 0.9, 1)
+emission_energy_multiplier = 0.1428
+rim_enabled = true
+rim = 0.1948
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1548
+
+[sub_resource type="BoxMesh" id="BoxMesh_0y6bm"]
+material = SubResource("StandardMaterial3D_6l87d")
+size = Vector3(0.9, 1.9, 0.14)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gqm5u"]
+albedo_color = Color(1, 0.72, 0.9, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(1, 0.72, 0.9, 1)
+emission_energy_multiplier = 0.1764
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="BoxMesh" id="BoxMesh_xbxxg"]
+material = SubResource("StandardMaterial3D_gqm5u")
+size = Vector3(0.648, 1.2919999, 0.04)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lfwfx"]
+albedo_color = Color(0.368, 0.592, 0.8, 1)
+metallic_specular = 0.52
+roughness = 0.54
+rim_enabled = true
+rim = 0.1444
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4644
+
+[sub_resource type="BoxMesh" id="BoxMesh_em4xx"]
+material = SubResource("StandardMaterial3D_lfwfx")
+size = Vector3(0.18, 0.9, 0.18)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_stic6"]
+albedo_color = Color(0.46, 0.74, 1, 1)
+metallic_specular = 0.52
+roughness = 0.18
+emission_enabled = true
+emission = Color(0.72, 0.92, 1, 1)
+emission_energy_multiplier = 0.1428
+rim_enabled = true
+rim = 0.1948
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1548
+
+[sub_resource type="BoxMesh" id="BoxMesh_afq4e"]
+material = SubResource("StandardMaterial3D_stic6")
+size = Vector3(0.9, 1.9, 0.14)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4pb2g"]
+albedo_color = Color(0.72, 0.92, 1, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.72, 0.92, 1, 1)
+emission_energy_multiplier = 0.1764
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="BoxMesh" id="BoxMesh_qlli3"]
+material = SubResource("StandardMaterial3D_4pb2g")
+size = Vector3(0.648, 1.2919999, 0.04)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_51hva"]
+albedo_color = Color(0.3344, 0.264, 0.4928, 1)
+metallic_specular = 0.52
+roughness = 0.62
+rim_enabled = true
+rim = 0.1332
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5332
+
+[sub_resource type="BoxMesh" id="BoxMesh_womgm"]
+material = SubResource("StandardMaterial3D_51hva")
+size = Vector3(1.6, 1.6, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2vvrb"]
+albedo_color = Color(0.38, 0.3, 0.56, 1)
+metallic_specular = 0.52
+roughness = 0.44
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="BoxMesh" id="BoxMesh_xuuwx"]
+material = SubResource("StandardMaterial3D_2vvrb")
+size = Vector3(0.12, 1.6, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dapjd"]
+albedo_color = Color(0.38, 0.3, 0.56, 1)
+metallic_specular = 0.52
+roughness = 0.44
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="BoxMesh" id="BoxMesh_pkpsm"]
+material = SubResource("StandardMaterial3D_dapjd")
+size = Vector3(0.12, 1.6, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2kl50"]
+albedo_color = Color(0.4172, 0.342, 0.58640003, 1)
+metallic_specular = 0.52
+roughness = 0.34
+rim_enabled = true
+rim = 0.1724
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2924
+
+[sub_resource type="BoxMesh" id="BoxMesh_h2dh5"]
+material = SubResource("StandardMaterial3D_2kl50")
+size = Vector3(1.408, 0.08, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qsqsw"]
+albedo_color = Color(0.94, 0.6, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.9472, 0.648, 0.8944, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_mslli"]
+material = SubResource("StandardMaterial3D_qsqsw")
+radius = 0.06
+height = 0.32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ufnes"]
+albedo_color = Color(0.94, 0.6, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.9472, 0.648, 0.8944, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_qnpm6"]
+material = SubResource("StandardMaterial3D_ufnes")
+radius = 0.07
+height = 0.38
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3puva"]
+albedo_color = Color(0.94, 0.6, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.9472, 0.648, 0.8944, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_p3vop"]
+material = SubResource("StandardMaterial3D_3puva")
+radius = 0.06
+height = 0.44
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t0h2u"]
+albedo_color = Color(0.4172, 0.342, 0.58640003, 1)
+metallic_specular = 0.52
+roughness = 0.34
+rim_enabled = true
+rim = 0.1724
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2924
+
+[sub_resource type="BoxMesh" id="BoxMesh_hu1ku"]
+material = SubResource("StandardMaterial3D_t0h2u")
+size = Vector3(1.408, 0.08, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7r3pb"]
+albedo_color = Color(0.94, 0.6, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.9472, 0.648, 0.8944, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_0xsgb"]
+material = SubResource("StandardMaterial3D_7r3pb")
+radius = 0.06
+height = 0.32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g2h4v"]
+albedo_color = Color(0.94, 0.6, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.9472, 0.648, 0.8944, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ra31q"]
+material = SubResource("StandardMaterial3D_g2h4v")
+radius = 0.07
+height = 0.38
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ngk2"]
+albedo_color = Color(0.94, 0.6, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.9472, 0.648, 0.8944, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_16duv"]
+material = SubResource("StandardMaterial3D_7ngk2")
+radius = 0.06
+height = 0.44
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qym78"]
+albedo_color = Color(0.4172, 0.342, 0.58640003, 1)
+metallic_specular = 0.52
+roughness = 0.34
+rim_enabled = true
+rim = 0.1724
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2924
+
+[sub_resource type="BoxMesh" id="BoxMesh_71eey"]
+material = SubResource("StandardMaterial3D_qym78")
+size = Vector3(1.408, 0.08, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vkipy"]
+albedo_color = Color(0.2464, 0.3344, 0.528, 1)
+metallic_specular = 0.52
+roughness = 0.62
+rim_enabled = true
+rim = 0.1332
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.5332
+
+[sub_resource type="BoxMesh" id="BoxMesh_lxi34"]
+material = SubResource("StandardMaterial3D_vkipy")
+size = Vector3(1.6, 1.6, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cwtn4"]
+albedo_color = Color(0.28, 0.38, 0.6, 1)
+metallic_specular = 0.52
+roughness = 0.44
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="BoxMesh" id="BoxMesh_1p5m7"]
+material = SubResource("StandardMaterial3D_cwtn4")
+size = Vector3(0.12, 1.6, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dtt1x"]
+albedo_color = Color(0.28, 0.38, 0.6, 1)
+metallic_specular = 0.52
+roughness = 0.44
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="BoxMesh" id="BoxMesh_evjj5"]
+material = SubResource("StandardMaterial3D_dtt1x")
+size = Vector3(0.12, 1.6, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uwoxq"]
+albedo_color = Color(0.3232, 0.4172, 0.624, 1)
+metallic_specular = 0.52
+roughness = 0.34
+rim_enabled = true
+rim = 0.1724
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2924
+
+[sub_resource type="BoxMesh" id="BoxMesh_w0irx"]
+material = SubResource("StandardMaterial3D_uwoxq")
+size = Vector3(1.408, 0.08, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cha5s"]
+albedo_color = Color(0.54, 0.88, 1, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.5952, 0.8944, 1, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_0g63o"]
+material = SubResource("StandardMaterial3D_cha5s")
+radius = 0.06
+height = 0.32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cbx66"]
+albedo_color = Color(0.54, 0.88, 1, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.5952, 0.8944, 1, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_bpr2u"]
+material = SubResource("StandardMaterial3D_cbx66")
+radius = 0.07
+height = 0.38
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6f6c7"]
+albedo_color = Color(0.54, 0.88, 1, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.5952, 0.8944, 1, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_lvwwu"]
+material = SubResource("StandardMaterial3D_6f6c7")
+radius = 0.06
+height = 0.44
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u5bno"]
+albedo_color = Color(0.3232, 0.4172, 0.624, 1)
+metallic_specular = 0.52
+roughness = 0.34
+rim_enabled = true
+rim = 0.1724
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2924
+
+[sub_resource type="BoxMesh" id="BoxMesh_gp0hl"]
+material = SubResource("StandardMaterial3D_u5bno")
+size = Vector3(1.408, 0.08, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5upn6"]
+albedo_color = Color(0.54, 0.88, 1, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.5952, 0.8944, 1, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_dhmdk"]
+material = SubResource("StandardMaterial3D_5upn6")
+radius = 0.06
+height = 0.32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7vgyn"]
+albedo_color = Color(0.54, 0.88, 1, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.5952, 0.8944, 1, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_p4qmp"]
+material = SubResource("StandardMaterial3D_7vgyn")
+radius = 0.07
+height = 0.38
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p7lnw"]
+albedo_color = Color(0.54, 0.88, 1, 1)
+metallic_specular = 0.52
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.5952, 0.8944, 1, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.2088
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.0688
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_xofl1"]
+material = SubResource("StandardMaterial3D_p7lnw")
+radius = 0.06
+height = 0.44
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vry0n"]
+albedo_color = Color(0.3232, 0.4172, 0.624, 1)
+metallic_specular = 0.52
+roughness = 0.34
+rim_enabled = true
+rim = 0.1724
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.2924
+
+[sub_resource type="BoxMesh" id="BoxMesh_ycp1m"]
+material = SubResource("StandardMaterial3D_vry0n")
+size = Vector3(1.408, 0.08, 0.52)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ypd2h"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4553d"]
+albedo_color = Color(0.86, 0.54, 0.8, 1)
+metallic_specular = 0.52
+roughness = 0.44
+emission_enabled = true
+emission = Color(1, 0.72, 0.84, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_abhsv"]
+material = SubResource("StandardMaterial3D_4553d")
+radius = 0.056
+height = 0.112
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vpwgk"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b5pwo"]
+albedo_color = Color(0.72240007, 0.45360005, 0.67200005, 1)
+metallic_specular = 0.52
+roughness = 0.58
+rim_enabled = true
+rim = 0.1388
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4988
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_e2ata"]
+material = SubResource("StandardMaterial3D_b5pwo")
+top_radius = 0.2016
+bottom_radius = 0.2016
+height = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bhftb"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m34j6"]
+albedo_color = Color(0.8642, 0.55380005, 0.806, 1)
+metallic_specular = 0.52
+roughness = 0.44
+emission_enabled = true
+emission = Color(1, 0.72, 0.84, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_em00c"]
+material = SubResource("StandardMaterial3D_m34j6")
+radius = 0.056
+height = 0.112
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qclfc"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8w31l"]
+albedo_color = Color(0.72240007, 0.45360005, 0.67200005, 1)
+metallic_specular = 0.52
+roughness = 0.58
+rim_enabled = true
+rim = 0.1388
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4988
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jsg3r"]
+material = SubResource("StandardMaterial3D_8w31l")
+top_radius = 0.2016
+bottom_radius = 0.2016
+height = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ffeq"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wpf07"]
+albedo_color = Color(0.86840004, 0.5676, 0.81200004, 1)
+metallic_specular = 0.52
+roughness = 0.44
+emission_enabled = true
+emission = Color(1, 0.72, 0.84, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_7os43"]
+material = SubResource("StandardMaterial3D_wpf07")
+radius = 0.056
+height = 0.112
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_56t50"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nf8b7"]
+albedo_color = Color(0.72240007, 0.45360005, 0.67200005, 1)
+metallic_specular = 0.52
+roughness = 0.58
+rim_enabled = true
+rim = 0.1388
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4988
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kxkij"]
+material = SubResource("StandardMaterial3D_nf8b7")
+top_radius = 0.2016
+bottom_radius = 0.2016
+height = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t6wc0"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ew6ew"]
+albedo_color = Color(0.48, 0.72, 0.98, 1)
+metallic_specular = 0.52
+roughness = 0.44
+emission_enabled = true
+emission = Color(0.72, 0.92, 1, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_qh0hi"]
+material = SubResource("StandardMaterial3D_ew6ew")
+radius = 0.056
+height = 0.112
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sxoga"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pcijw"]
+albedo_color = Color(0.4032, 0.60480005, 0.82320005, 1)
+metallic_specular = 0.52
+roughness = 0.58
+rim_enabled = true
+rim = 0.1388
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4988
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_mjswb"]
+material = SubResource("StandardMaterial3D_pcijw")
+top_radius = 0.2016
+bottom_radius = 0.2016
+height = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0ihp6"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_826d0"]
+albedo_color = Color(0.4956, 0.72840005, 0.9806, 1)
+metallic_specular = 0.52
+roughness = 0.44
+emission_enabled = true
+emission = Color(0.72, 0.92, 1, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_x35kl"]
+material = SubResource("StandardMaterial3D_826d0")
+radius = 0.056
+height = 0.112
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cicx4"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1nusy"]
+albedo_color = Color(0.4032, 0.60480005, 0.82320005, 1)
+metallic_specular = 0.52
+roughness = 0.58
+rim_enabled = true
+rim = 0.1388
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4988
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_fctjs"]
+material = SubResource("StandardMaterial3D_1nusy")
+top_radius = 0.2016
+bottom_radius = 0.2016
+height = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d6a8m"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lql85"]
+albedo_color = Color(0.5112, 0.7368, 0.98120004, 1)
+metallic_specular = 0.52
+roughness = 0.44
+emission_enabled = true
+emission = Color(0.72, 0.92, 1, 1)
+emission_energy_multiplier = 0.0336
+rim_enabled = true
+rim = 0.1584
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.3784
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_klr8y"]
+material = SubResource("StandardMaterial3D_lql85")
+radius = 0.056
+height = 0.112
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aipfo"]
+albedo_color = Color(0.84, 0.86, 1, 1)
+albedo_texture = ExtResource("5_ww5oe")
+roughness = 0.6
+roughness_texture = ExtResource("7_urhyj")
+normal_enabled = true
+normal_texture = ExtResource("6_qr3nr")
+clearcoat_enabled = true
+clearcoat = 0.08
+uv1_scale = Vector3(1.7, 1.7, 1.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nchwq"]
+albedo_color = Color(0.4032, 0.60480005, 0.82320005, 1)
+metallic_specular = 0.52
+roughness = 0.58
+rim_enabled = true
+rim = 0.1388
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.4988
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_28na1"]
+material = SubResource("StandardMaterial3D_nchwq")
+top_radius = 0.2016
+bottom_radius = 0.2016
+height = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4bcrr"]
+albedo_color = Color(0.92480004, 0.624, 0.90599996, 1)
+metallic_specular = 0.52
+roughness = 0.2
+emission_enabled = true
+emission = Color(0.92, 0.6, 0.9, 1)
+emission_energy_multiplier = 0.1428
+rim_enabled = true
+rim = 0.192
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.172
+
+[sub_resource type="BoxMesh" id="BoxMesh_l5oj5"]
+material = SubResource("StandardMaterial3D_4bcrr")
+size = Vector3(1.5, 0.08, 0.38)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uky1s"]
+albedo_color = Color(0.92, 0.6, 0.9, 1)
+metallic_specular = 0.52
+roughness = 0.12
+emission_enabled = true
+emission = Color(0.92, 0.6, 0.9, 1)
+emission_energy_multiplier = 0.11424
+rim_enabled = true
+rim = 0.2032
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1032
+
+[sub_resource type="BoxMesh" id="BoxMesh_scml5"]
+material = SubResource("StandardMaterial3D_uky1s")
+size = Vector3(1.54, 0.08, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nhhrm"]
+material = SubResource("StandardMaterial3D_uky1s")
+size = Vector3(1.54, 0.08, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1doa6"]
+material = SubResource("StandardMaterial3D_uky1s")
+size = Vector3(0.08, 0.08, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tdryy"]
+material = SubResource("StandardMaterial3D_uky1s")
+size = Vector3(0.08, 0.08, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q28wt"]
+albedo_color = Color(0.5676, 0.86840004, 1, 1)
+metallic_specular = 0.52
+roughness = 0.2
+emission_enabled = true
+emission = Color(0.54, 0.86, 1, 1)
+emission_energy_multiplier = 0.1428
+rim_enabled = true
+rim = 0.192
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.172
+
+[sub_resource type="BoxMesh" id="BoxMesh_vbj7f"]
+material = SubResource("StandardMaterial3D_q28wt")
+size = Vector3(1.5, 0.08, 0.38)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ws3dr"]
+albedo_color = Color(0.54, 0.86, 1, 1)
+metallic_specular = 0.52
+roughness = 0.12
+emission_enabled = true
+emission = Color(0.54, 0.86, 1, 1)
+emission_energy_multiplier = 0.11424
+rim_enabled = true
+rim = 0.2032
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1032
+
+[sub_resource type="BoxMesh" id="BoxMesh_kvk4n"]
+material = SubResource("StandardMaterial3D_ws3dr")
+size = Vector3(1.54, 0.08, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gm186"]
+material = SubResource("StandardMaterial3D_ws3dr")
+size = Vector3(1.54, 0.08, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ym7cv"]
+material = SubResource("StandardMaterial3D_ws3dr")
+size = Vector3(0.08, 0.08, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_78rhp"]
+material = SubResource("StandardMaterial3D_ws3dr")
+size = Vector3(0.08, 0.08, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pa5s7"]
+albedo_color = Color(0.84, 0.54, 0.88, 1)
+metallic_specular = 0.52
+roughness = 0.22
+rim_enabled = true
+rim = 0.1892
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1892
+
+[sub_resource type="BoxMesh" id="BoxMesh_a1uo6"]
+material = SubResource("StandardMaterial3D_pa5s7")
+size = Vector3(1.1, 2.2, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xdolv"]
+albedo_color = Color(0.94, 0.78, 1, 1)
+metallic_specular = 0.52
+roughness = 0.1
+emission_enabled = true
+emission = Color(0.94, 0.78, 1, 1)
+emission_energy_multiplier = 0.105
+rim_enabled = true
+rim = 0.206
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.086
+
+[sub_resource type="BoxMesh" id="BoxMesh_kfffu"]
+material = SubResource("StandardMaterial3D_xdolv")
+size = Vector3(0.85800004, 1.628, 0.03)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qjwg2"]
+albedo_color = Color(0.42, 0.74, 1, 1)
+metallic_specular = 0.52
+roughness = 0.22
+rim_enabled = true
+rim = 0.1892
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.1892
+
+[sub_resource type="BoxMesh" id="BoxMesh_v814d"]
+material = SubResource("StandardMaterial3D_qjwg2")
+size = Vector3(1.1, 2.2, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b1fhh"]
+albedo_color = Color(0.72, 0.9, 1, 1)
+metallic_specular = 0.52
+roughness = 0.1
+emission_enabled = true
+emission = Color(0.72, 0.9, 1, 1)
+emission_energy_multiplier = 0.105
+rim_enabled = true
+rim = 0.206
+rim_tint = 0.3
+clearcoat_enabled = true
+clearcoat = 0.26
+clearcoat_roughness = 0.086
+
+[sub_resource type="BoxMesh" id="BoxMesh_73855"]
+material = SubResource("StandardMaterial3D_b1fhh")
+size = Vector3(0.85800004, 1.628, 0.03)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vv2kp"]
+albedo_color = Color(0.92, 0.94, 1, 1)
+metallic_specular = 0.48
+roughness = 0.16
+clearcoat_enabled = true
+clearcoat = 0.36
+clearcoat_roughness = 0.08
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ebtm3"]
+top_radius = 3.9
+bottom_radius = 4.4
+height = 0.92
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ww5oe"]
+albedo_color = Color(0.42, 0.84, 1, 1)
+roughness = 0.18
+emission_enabled = true
+emission = Color(0.42, 0.84, 1, 1)
+emission_energy_multiplier = 0.55
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_qr3nr"]
+top_radius = 2.9
+bottom_radius = 2.9
+height = 0.12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_urhyj"]
+transparency = 1
+albedo_color = Color(0.72, 0.94, 1, 0.78)
+roughness = 0.06
+emission_enabled = true
+emission = Color(0.58, 0.9, 1, 1)
+emission_energy_multiplier = 0.8
+clearcoat_enabled = true
+clearcoat = 0.24
+clearcoat_roughness = 0.04
+
+[sub_resource type="PrismMesh" id="PrismMesh_dfeh7"]
+left_to_right = 0.22
+size = Vector3(1.2, 4.6, 1.2)
+
+[sub_resource type="PrismMesh" id="PrismMesh_xt01t"]
+left_to_right = 0.3
+size = Vector3(0.9, 2.6, 0.9)
+
+[sub_resource type="PrismMesh" id="PrismMesh_y5vhy"]
+left_to_right = 0.3
+size = Vector3(0.9, 2.6, 0.9)
+
+[node name="MainPlaza" type="Node3D" unique_id=60380810]
+script = ExtResource("1_t5qhm")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1587319073]
+environment = SubResource("Environment_3fs2r")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=518480696]
+transform = Transform3D(1, 0, 0, 0, 0.7880107, 0.61566144, 0, -0.61566144, 0.7880107, 0, 16.8, 24.5)
+current = true
+fov = 58.0
+
+[node name="SunLight" type="DirectionalLight3D" parent="." unique_id=1053322483 groups=["Lighting"]]
+transform = Transform3D(0.8480481, -0.3938068, 0.35458517, 0, 0.66913056, 0.74314487, -0.52991927, -0.63022256, 0.5674549, 0, 0, 0)
+light_color = Color(0.74, 0.82, 1, 1)
+light_energy = 0.92
+light_angular_distance = 9.0
+shadow_enabled = true
+
+[node name="WarmFillLight" type="OmniLight3D" parent="." unique_id=430517214 groups=["Lighting"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.4, 4.8)
+light_color = Color(1, 0.8, 0.7, 1)
+light_energy = 0.96
+omni_range = 17.0
+
+[node name="RimFillLight" type="OmniLight3D" parent="." unique_id=736357593 groups=["Lighting"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8, 3.6, -4.8)
+light_color = Color(0.84, 0.88, 1, 1)
+light_energy = 0.62
+omni_range = 15.0
+
+[node name="BounceFillLight" type="OmniLight3D" parent="." unique_id=1616211682 groups=["Lighting"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6, 2.9, 2.8)
+light_color = Color(1, 0.74, 0.66, 1)
+light_energy = 0.55
+omni_range = 12.0
+
+[node name="PlazaBase" type="MeshInstance3D" parent="." unique_id=132954602 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+material_override = SubResource("StandardMaterial3D_dfeh7")
+mesh = SubResource("BoxMesh_vfroa")
+
+[node name="CenterPlate" type="MeshInstance3D" parent="." unique_id=1341368519 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+material_override = SubResource("StandardMaterial3D_xt01t")
+mesh = SubResource("BoxMesh_gd7nt")
+
+[node name="CenterRing" type="MeshInstance3D" parent="." unique_id=836149845 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
+mesh = SubResource("CylinderMesh_vv2kp")
+
+[node name="CenterRugBase" type="MeshInstance3D" parent="." unique_id=1254387889 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, 0)
+material_override = SubResource("StandardMaterial3D_y5vhy")
+mesh = SubResource("BoxMesh_ww5oe")
+
+[node name="CenterRugTrimNorth" type="MeshInstance3D" parent="." unique_id=488465960 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.105000004, -2.83)
+material_override = SubResource("StandardMaterial3D_tyj0x")
+mesh = SubResource("BoxMesh_urhyj")
+
+[node name="CenterRugTrimSouth" type="MeshInstance3D" parent="." unique_id=294137775 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.105000004, 2.83)
+material_override = SubResource("StandardMaterial3D_mxwki")
+mesh = SubResource("BoxMesh_dfeh7")
+
+[node name="CenterRugTrimWest" type="MeshInstance3D" parent="." unique_id=806494922 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.83, 0.105000004, 0)
+material_override = SubResource("StandardMaterial3D_8my2g")
+mesh = SubResource("BoxMesh_xt01t")
+
+[node name="CenterRugTrimEast" type="MeshInstance3D" parent="." unique_id=1534951855 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.83, 0.105000004, 0)
+material_override = SubResource("StandardMaterial3D_0banq")
+mesh = SubResource("BoxMesh_y5vhy")
+
+[node name="BillboardBase" type="MeshInstance3D" parent="." unique_id=615940317 groups=["CenterLandmark", "GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, -5.4)
+mesh = SubResource("BoxMesh_tyj0x")
+
+[node name="BillboardScreen" type="MeshInstance3D" parent="." unique_id=453586104 groups=["CenterLandmark", "GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9, -5.2)
+mesh = SubResource("BoxMesh_mxwki")
+
+[node name="NorthStairs_0" type="MeshInstance3D" parent="." unique_id=514155436 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0.1, -5.7)
+mesh = SubResource("BoxMesh_8my2g")
+
+[node name="NorthStairs_1" type="MeshInstance3D" parent="." unique_id=706162533 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0.3, -6.42)
+mesh = SubResource("BoxMesh_0banq")
+
+[node name="NorthStairs_2" type="MeshInstance3D" parent="." unique_id=1496836450 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0.5, -7.14)
+mesh = SubResource("BoxMesh_u7qew")
+
+[node name="NorthStairs_3" type="MeshInstance3D" parent="." unique_id=671978052 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0.70000005, -7.8599997)
+mesh = SubResource("BoxMesh_epcoe")
+
+[node name="NorthStairs_4" type="MeshInstance3D" parent="." unique_id=172063866 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0.90000004, -8.58)
+mesh = SubResource("BoxMesh_7n2dg")
+
+[node name="NorthStairs_5" type="MeshInstance3D" parent="." unique_id=512233756 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 1.1, -9.3)
+mesh = SubResource("BoxMesh_bhts0")
+
+[node name="PortalLeftFrame" type="MeshInstance3D" parent="." unique_id=1936160167 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7, 2, -2.2)
+mesh = SubResource("BoxMesh_fj56g")
+
+[node name="PortalLeftGlow" type="MeshInstance3D" parent="." unique_id=2059074860 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7, 1.8, -2)
+mesh = SubResource("BoxMesh_2ex3v")
+
+[node name="PortalRightFrame" type="MeshInstance3D" parent="." unique_id=1134949759 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 2, -1.8)
+mesh = SubResource("BoxMesh_lbmsu")
+
+[node name="PortalRightGlow" type="MeshInstance3D" parent="." unique_id=881775367 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 1.8, -1.6)
+mesh = SubResource("BoxMesh_rju4e")
+
+[node name="ColumnABase" type="MeshInstance3D" parent="." unique_id=604623337 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6, 0.15999997, 4.7)
+mesh = SubResource("BoxMesh_dxyxc")
+
+[node name="ColumnAShaft" type="MeshInstance3D" parent="." unique_id=1043166503 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6, 1.5, 4.7)
+mesh = SubResource("BoxMesh_qs7qd")
+
+[node name="ColumnACap" type="MeshInstance3D" parent="." unique_id=522241246 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6, 2.88, 4.7)
+mesh = SubResource("BoxMesh_il5pi")
+
+[node name="ColumnBBase" type="MeshInstance3D" parent="." unique_id=254787672 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0.15999997, 4.8)
+mesh = SubResource("BoxMesh_8qr5b")
+
+[node name="ColumnBShaft" type="MeshInstance3D" parent="." unique_id=407664649 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 1.5, 4.8)
+mesh = SubResource("BoxMesh_njdtn")
+
+[node name="ColumnBCap" type="MeshInstance3D" parent="." unique_id=492002221 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 2.88, 4.8)
+mesh = SubResource("BoxMesh_gh1ox")
+
+[node name="ColumnCBase" type="MeshInstance3D" parent="." unique_id=1533920913 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6, 0.15999997, -5.2)
+mesh = SubResource("BoxMesh_rqb2v")
+
+[node name="ColumnCShaft" type="MeshInstance3D" parent="." unique_id=773327583 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6, 1.5, -5.2)
+mesh = SubResource("BoxMesh_kd3n4")
+
+[node name="ColumnCCap" type="MeshInstance3D" parent="." unique_id=2100354852 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6, 2.88, -5.2)
+mesh = SubResource("BoxMesh_4qqbc")
+
+[node name="ColumnDBase" type="MeshInstance3D" parent="." unique_id=122726611 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0.15999997, -5)
+mesh = SubResource("BoxMesh_ep1jd")
+
+[node name="ColumnDShaft" type="MeshInstance3D" parent="." unique_id=2128858658 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 1.5, -5)
+mesh = SubResource("BoxMesh_ypd2h")
+
+[node name="ColumnDCap" type="MeshInstance3D" parent="." unique_id=1859275588 groups=["CenterLandmark"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 2.88, -5)
+mesh = SubResource("BoxMesh_vpwgk")
+
+[node name="PlazaWarmABulb" type="MeshInstance3D" parent="." unique_id=1408538541 groups=["Lighting"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1.2, 3.4)
+mesh = SubResource("SphereMesh_bhftb")
+
+[node name="PlazaWarmA" type="OmniLight3D" parent="." unique_id=756296792 groups=["Lighting"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1.2, 3.4)
+light_color = Color(1, 0.72, 0.62, 1)
+light_energy = 1.4
+omni_range = 5.4
+
+[node name="PlazaWarmBBulb" type="MeshInstance3D" parent="." unique_id=744416409 groups=["Lighting"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.2, 3.2)
+mesh = SubResource("SphereMesh_qclfc")
+
+[node name="PlazaWarmB" type="OmniLight3D" parent="." unique_id=1125957403 groups=["Lighting"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.2, 3.2)
+light_color = Color(1, 0.72, 0.62, 1)
+light_energy = 1.4
+omni_range = 5.4
+
+[node name="NorthPathPlate" type="MeshInstance3D" parent="." unique_id=1224309495 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, -4.3)
+material_override = SubResource("StandardMaterial3D_u7qew")
+mesh = SubResource("BoxMesh_3ffeq")
+
+[node name="NorthPathTrimNorth" type="MeshInstance3D" parent="." unique_id=596351599 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.049999997, -5.62)
+material_override = SubResource("StandardMaterial3D_epcoe")
+mesh = SubResource("BoxMesh_56t50")
+
+[node name="NorthPathTrimSouth" type="MeshInstance3D" parent="." unique_id=2057027487 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.049999997, -2.9800003)
+material_override = SubResource("StandardMaterial3D_7n2dg")
+mesh = SubResource("BoxMesh_t6wc0")
+
+[node name="NorthPathTrimWest" type="MeshInstance3D" parent="." unique_id=644822123 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.42, 0.049999997, -4.3)
+material_override = SubResource("StandardMaterial3D_bhts0")
+mesh = SubResource("BoxMesh_sxoga")
+
+[node name="NorthPathTrimEast" type="MeshInstance3D" parent="." unique_id=1239861304 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.42, 0.049999997, -4.3)
+material_override = SubResource("StandardMaterial3D_fj56g")
+mesh = SubResource("BoxMesh_0ihp6")
+
+[node name="SouthPathPlate" type="MeshInstance3D" parent="." unique_id=1344673074 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 4.8)
+material_override = SubResource("StandardMaterial3D_2ex3v")
+mesh = SubResource("BoxMesh_cicx4")
+
+[node name="SouthPathTrimNorth" type="MeshInstance3D" parent="." unique_id=179515421 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.049999997, 3.6800003)
+material_override = SubResource("StandardMaterial3D_lbmsu")
+mesh = SubResource("BoxMesh_d6a8m")
+
+[node name="SouthPathTrimSouth" type="MeshInstance3D" parent="." unique_id=315521717 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.049999997, 5.92)
+material_override = SubResource("StandardMaterial3D_rju4e")
+mesh = SubResource("BoxMesh_aipfo")
+
+[node name="SouthPathTrimWest" type="MeshInstance3D" parent="." unique_id=1043185819 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.82, 0.049999997, 4.8)
+material_override = SubResource("StandardMaterial3D_dxyxc")
+mesh = SubResource("BoxMesh_8qb8n")
+
+[node name="SouthPathTrimEast" type="MeshInstance3D" parent="." unique_id=2011789176 groups=["PathSystem"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.82, 0.049999997, 4.8)
+material_override = SubResource("StandardMaterial3D_qs7qd")
+mesh = SubResource("BoxMesh_uxdop")
+
+[node name="PlazaPlanterLeftPot" type="MeshInstance3D" parent="." unique_id=284960321 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0.45, 2.2)
+mesh = SubResource("CylinderMesh_wy0mn")
+
+[node name="PlazaPlanterLeftSoil" type="MeshInstance3D" parent="." unique_id=61281839 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0.63, 2.2)
+mesh = SubResource("CylinderMesh_dwfci")
+
+[node name="PlazaPlanterLeftLeafA" type="MeshInstance3D" parent="." unique_id=1891517440 groups=["DecorPlanters"]]
+transform = Transform3D(0.88294756, -0.46947157, 0, 0.46947157, 0.88294756, 0, 0, 0, 1, -5.11, 1.23, 2.2)
+mesh = SubResource("CapsuleMesh_3kyt7")
+
+[node name="PlazaPlanterLeftLeafB" type="MeshInstance3D" parent="." unique_id=1456190127 groups=["DecorPlanters"]]
+transform = Transform3D(0.8290376, 0.5591929, 0, -0.5591929, 0.8290376, 0, 0, 0, 1, -4.901, 1.29, 2.26)
+mesh = SubResource("CapsuleMesh_wgo8u")
+
+[node name="PlazaPlanterLeftLeafC" type="MeshInstance3D" parent="." unique_id=2109845249 groups=["DecorPlanters"]]
+transform = Transform3D(0.9945219, -0.104528464, 0, 0.104528464, 0.9945219, 0, 0, 0, 1, -5, 1.37, 2.15)
+mesh = SubResource("CapsuleMesh_0lnvc")
+
+[node name="PlazaPlanterRightPot" type="MeshInstance3D" parent="." unique_id=707105543 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.45, 2)
+mesh = SubResource("CylinderMesh_k5wy0")
+
+[node name="PlazaPlanterRightSoil" type="MeshInstance3D" parent="." unique_id=1841809607 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.63, 2)
+mesh = SubResource("CylinderMesh_ymb31")
+
+[node name="PlazaPlanterRightLeafA" type="MeshInstance3D" parent="." unique_id=261757110 groups=["DecorPlanters"]]
+transform = Transform3D(0.88294756, -0.46947157, 0, 0.46947157, 0.88294756, 0, 0, 0, 1, 4.89, 1.23, 2)
+mesh = SubResource("CapsuleMesh_5q5f5")
+
+[node name="PlazaPlanterRightLeafB" type="MeshInstance3D" parent="." unique_id=60552673 groups=["DecorPlanters"]]
+transform = Transform3D(0.8290376, 0.5591929, 0, -0.5591929, 0.8290376, 0, 0, 0, 1, 5.099, 1.29, 2.06)
+mesh = SubResource("CapsuleMesh_qo5uw")
+
+[node name="PlazaPlanterRightLeafC" type="MeshInstance3D" parent="." unique_id=576201216 groups=["DecorPlanters"]]
+transform = Transform3D(0.9945219, -0.104528464, 0, 0.104528464, 0.9945219, 0, 0, 0, 1, 5, 1.37, 1.95)
+mesh = SubResource("CapsuleMesh_lxbw8")
+
+[node name="LobbyBenchLeftSeat" type="MeshInstance3D" parent="." unique_id=144681979 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 0.48, 5.7)
+material_override = SubResource("StandardMaterial3D_il5pi")
+mesh = SubResource("BoxMesh_fgvi1")
+
+[node name="LobbyBenchLeftBack" type="MeshInstance3D" parent="." unique_id=604893315 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 0.79999995, 5.4983997)
+material_override = SubResource("StandardMaterial3D_8qr5b")
+mesh = SubResource("BoxMesh_hc8y8")
+
+[node name="LobbyBenchLeftLegL" type="MeshInstance3D" parent="." unique_id=973307306 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.664, 0.34, 5.7)
+material_override = SubResource("StandardMaterial3D_njdtn")
+mesh = SubResource("BoxMesh_met63")
+
+[node name="LobbyBenchLeftLegR" type="MeshInstance3D" parent="." unique_id=1185122496 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9359999, 0.34, 5.7)
+material_override = SubResource("StandardMaterial3D_gh1ox")
+mesh = SubResource("BoxMesh_fwml2")
+
+[node name="LobbyBenchRightSeat" type="MeshInstance3D" parent="." unique_id=836225087 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0.48, 5.5)
+material_override = SubResource("StandardMaterial3D_rqb2v")
+mesh = SubResource("BoxMesh_0i8im")
+
+[node name="LobbyBenchRightBack" type="MeshInstance3D" parent="." unique_id=411136409 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0.79999995, 5.2984)
+material_override = SubResource("StandardMaterial3D_kd3n4")
+mesh = SubResource("BoxMesh_55dxj")
+
+[node name="LobbyBenchRightLegL" type="MeshInstance3D" parent="." unique_id=757900241 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9359999, 0.34, 5.5)
+material_override = SubResource("StandardMaterial3D_4qqbc")
+mesh = SubResource("BoxMesh_7wli8")
+
+[node name="LobbyBenchRightLegR" type="MeshInstance3D" parent="." unique_id=1905902207 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.664, 0.34, 5.5)
+material_override = SubResource("StandardMaterial3D_ep1jd")
+mesh = SubResource("BoxMesh_6lbd5")
+
+[node name="PortalSignLeftPole" type="MeshInstance3D" parent="." unique_id=1716735472 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.75000006, -2.1)
+mesh = SubResource("BoxMesh_7pq83")
+
+[node name="PortalSignLeftPanel" type="MeshInstance3D" parent="." unique_id=1947099148 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 1.6500001, -2.1)
+mesh = SubResource("BoxMesh_0y6bm")
+
+[node name="PortalSignLeftInset" type="MeshInstance3D" parent="." unique_id=264425067 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 1.6500001, -2.01)
+mesh = SubResource("BoxMesh_xbxxg")
+
+[node name="PortalSignRightPole" type="MeshInstance3D" parent="." unique_id=2081148021 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.75000006, -1.7)
+mesh = SubResource("BoxMesh_em4xx")
+
+[node name="PortalSignRightPanel" type="MeshInstance3D" parent="." unique_id=1272539638 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 1.6500001, -1.7)
+mesh = SubResource("BoxMesh_afq4e")
+
+[node name="PortalSignRightInset" type="MeshInstance3D" parent="." unique_id=1730981744 groups=["EntranceNodes"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 1.6500001, -1.61)
+mesh = SubResource("BoxMesh_qlli3")
+
+[node name="LobbyKioskLeftBack" type="MeshInstance3D" parent="." unique_id=2128338456 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0.86, 1.1)
+mesh = SubResource("BoxMesh_womgm")
+
+[node name="LobbyKioskLeftSideL" type="MeshInstance3D" parent="." unique_id=758670310 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.736, 0.86, 1.1)
+mesh = SubResource("BoxMesh_xuuwx")
+
+[node name="LobbyKioskLeftSideR" type="MeshInstance3D" parent="." unique_id=1545852732 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.264, 0.86, 1.1)
+mesh = SubResource("BoxMesh_pkpsm")
+
+[node name="LobbyKioskLeftShelf0" type="MeshInstance3D" parent="." unique_id=71895651 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0.28399998, 1.1)
+mesh = SubResource("BoxMesh_h2dh5")
+
+[node name="LobbyKioskLeftProps0Bottle0" type="MeshInstance3D" parent="." unique_id=1578472661 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.384, 0.394, 1.1)
+mesh = SubResource("CapsuleMesh_mslli")
+
+[node name="LobbyKioskLeftProps0Bottle1" type="MeshInstance3D" parent="." unique_id=641159328 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0039997, 0.394, 1.1)
+mesh = SubResource("CapsuleMesh_qnpm6")
+
+[node name="LobbyKioskLeftProps0Bottle2" type="MeshInstance3D" parent="." unique_id=2050882470 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6239996, 0.394, 1.1)
+mesh = SubResource("CapsuleMesh_p3vop")
+
+[node name="LobbyKioskLeftShelf1" type="MeshInstance3D" parent="." unique_id=679764208 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0.86, 1.1)
+mesh = SubResource("BoxMesh_hu1ku")
+
+[node name="LobbyKioskLeftProps1Bottle0" type="MeshInstance3D" parent="." unique_id=1668544431 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.384, 0.97, 1.1)
+mesh = SubResource("CapsuleMesh_0xsgb")
+
+[node name="LobbyKioskLeftProps1Bottle1" type="MeshInstance3D" parent="." unique_id=1655645904 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0039997, 0.97, 1.1)
+mesh = SubResource("CapsuleMesh_ra31q")
+
+[node name="LobbyKioskLeftProps1Bottle2" type="MeshInstance3D" parent="." unique_id=1253183203 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6239996, 0.97, 1.1)
+mesh = SubResource("CapsuleMesh_16duv")
+
+[node name="LobbyKioskLeftShelf2" type="MeshInstance3D" parent="." unique_id=1267319756 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 1.4360001, 1.1)
+mesh = SubResource("BoxMesh_71eey")
+
+[node name="LobbyKioskRightBack" type="MeshInstance3D" parent="." unique_id=1955149813 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.86, 0.9)
+mesh = SubResource("BoxMesh_lxi34")
+
+[node name="LobbyKioskRightSideL" type="MeshInstance3D" parent="." unique_id=2011616338 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.264, 0.86, 0.9)
+mesh = SubResource("BoxMesh_1p5m7")
+
+[node name="LobbyKioskRightSideR" type="MeshInstance3D" parent="." unique_id=352441748 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.736, 0.86, 0.9)
+mesh = SubResource("BoxMesh_evjj5")
+
+[node name="LobbyKioskRightShelf0" type="MeshInstance3D" parent="." unique_id=1875991202 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.28399998, 0.9)
+mesh = SubResource("BoxMesh_w0irx")
+
+[node name="LobbyKioskRightProps0Bottle0" type="MeshInstance3D" parent="." unique_id=592878952 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.616, 0.394, 0.9)
+mesh = SubResource("CapsuleMesh_0g63o")
+
+[node name="LobbyKioskRightProps0Bottle1" type="MeshInstance3D" parent="." unique_id=432156254 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9960003, 0.394, 0.9)
+mesh = SubResource("CapsuleMesh_bpr2u")
+
+[node name="LobbyKioskRightProps0Bottle2" type="MeshInstance3D" parent="." unique_id=2012025192 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3760004, 0.394, 0.9)
+mesh = SubResource("CapsuleMesh_lvwwu")
+
+[node name="LobbyKioskRightShelf1" type="MeshInstance3D" parent="." unique_id=1411914992 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.86, 0.9)
+mesh = SubResource("BoxMesh_gp0hl")
+
+[node name="LobbyKioskRightProps1Bottle0" type="MeshInstance3D" parent="." unique_id=1347284364 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.616, 0.97, 0.9)
+mesh = SubResource("CapsuleMesh_dhmdk")
+
+[node name="LobbyKioskRightProps1Bottle1" type="MeshInstance3D" parent="." unique_id=1065778249 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9960003, 0.97, 0.9)
+mesh = SubResource("CapsuleMesh_p4qmp")
+
+[node name="LobbyKioskRightProps1Bottle2" type="MeshInstance3D" parent="." unique_id=544747276 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3760004, 0.97, 0.9)
+mesh = SubResource("CapsuleMesh_xofl1")
+
+[node name="LobbyKioskRightShelf2" type="MeshInstance3D" parent="." unique_id=114976859 groups=["GuideKiosks"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1.4360001, 0.9)
+mesh = SubResource("BoxMesh_ycp1m")
+
+[node name="PlazaPodsLeftSeat0" type="MeshInstance3D" parent="." unique_id=281617426 groups=["LoungeIslands"]]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -3.1039999, 0.32, 3.2)
+material_override = SubResource("StandardMaterial3D_ypd2h")
+mesh = SubResource("CapsuleMesh_abhsv")
+
+[node name="PlazaPodsLeftBase0" type="MeshInstance3D" parent="." unique_id=1104702165 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1039999, 0.2, 3.2)
+material_override = SubResource("StandardMaterial3D_vpwgk")
+mesh = SubResource("CylinderMesh_e2ata")
+
+[node name="PlazaPodsLeftSeat1" type="MeshInstance3D" parent="." unique_id=1300924773 groups=["LoungeIslands"]]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2.6, 0.32, 3.2824643)
+material_override = SubResource("StandardMaterial3D_bhftb")
+mesh = SubResource("CapsuleMesh_em00c")
+
+[node name="PlazaPodsLeftBase1" type="MeshInstance3D" parent="." unique_id=876515559 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6, 0.2, 3.2824643)
+material_override = SubResource("StandardMaterial3D_qclfc")
+mesh = SubResource("CylinderMesh_jsg3r")
+
+[node name="PlazaPodsLeftSeat2" type="MeshInstance3D" parent="." unique_id=291656196 groups=["LoungeIslands"]]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2.096, 0.32, 3.2891111)
+material_override = SubResource("StandardMaterial3D_3ffeq")
+mesh = SubResource("CapsuleMesh_7os43")
+
+[node name="PlazaPodsLeftBase2" type="MeshInstance3D" parent="." unique_id=1109824989 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.096, 0.2, 3.2891111)
+material_override = SubResource("StandardMaterial3D_56t50")
+mesh = SubResource("CylinderMesh_kxkij")
+
+[node name="PlazaPodsRightSeat0" type="MeshInstance3D" parent="." unique_id=1078651725 groups=["LoungeIslands"]]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2.096, 0.32, 3)
+material_override = SubResource("StandardMaterial3D_t6wc0")
+mesh = SubResource("CapsuleMesh_qh0hi")
+
+[node name="PlazaPodsRightBase0" type="MeshInstance3D" parent="." unique_id=156583706 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.096, 0.2, 3)
+material_override = SubResource("StandardMaterial3D_sxoga")
+mesh = SubResource("CylinderMesh_mjswb")
+
+[node name="PlazaPodsRightSeat1" type="MeshInstance3D" parent="." unique_id=774286775 groups=["LoungeIslands"]]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2.6, 0.32, 3.0824642)
+material_override = SubResource("StandardMaterial3D_0ihp6")
+mesh = SubResource("CapsuleMesh_x35kl")
+
+[node name="PlazaPodsRightBase1" type="MeshInstance3D" parent="." unique_id=1394022593 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 0.2, 3.0824642)
+material_override = SubResource("StandardMaterial3D_cicx4")
+mesh = SubResource("CylinderMesh_fctjs")
+
+[node name="PlazaPodsRightSeat2" type="MeshInstance3D" parent="." unique_id=1221466737 groups=["LoungeIslands"]]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 3.1039999, 0.32, 3.089111)
+material_override = SubResource("StandardMaterial3D_d6a8m")
+mesh = SubResource("CapsuleMesh_klr8y")
+
+[node name="PlazaPodsRightBase2" type="MeshInstance3D" parent="." unique_id=831080944 groups=["LoungeIslands"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1039999, 0.2, 3.089111)
+material_override = SubResource("StandardMaterial3D_aipfo")
+mesh = SubResource("CylinderMesh_28na1")
+
+[node name="LobbyHaloShelfLeftBoard" type="MeshInstance3D" parent="." unique_id=480156071 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.2, 1.05)
+mesh = SubResource("BoxMesh_l5oj5")
+
+[node name="LobbyHaloShelfLeftTrimNorth" type="MeshInstance3D" parent="." unique_id=1418656145 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.24, 0.84)
+mesh = SubResource("BoxMesh_scml5")
+
+[node name="LobbyHaloShelfLeftTrimSouth" type="MeshInstance3D" parent="." unique_id=483434966 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.24, 1.26)
+mesh = SubResource("BoxMesh_nhhrm")
+
+[node name="LobbyHaloShelfLeftTrimWest" type="MeshInstance3D" parent="." unique_id=729353552 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.77, 2.24, 1.05)
+mesh = SubResource("BoxMesh_1doa6")
+
+[node name="LobbyHaloShelfLeftTrimEast" type="MeshInstance3D" parent="." unique_id=1710187542 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.23, 2.24, 1.05)
+mesh = SubResource("BoxMesh_tdryy")
+
+[node name="LobbyHaloShelfRightBoard" type="MeshInstance3D" parent="." unique_id=479397470 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.2, 0.85)
+mesh = SubResource("BoxMesh_vbj7f")
+
+[node name="LobbyHaloShelfRightTrimNorth" type="MeshInstance3D" parent="." unique_id=1455214803 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.24, 0.64000005)
+mesh = SubResource("BoxMesh_kvk4n")
+
+[node name="LobbyHaloShelfRightTrimSouth" type="MeshInstance3D" parent="." unique_id=850417516 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.24, 1.0600001)
+mesh = SubResource("BoxMesh_gm186")
+
+[node name="LobbyHaloShelfRightTrimWest" type="MeshInstance3D" parent="." unique_id=2119039161 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.23, 2.24, 0.85)
+mesh = SubResource("BoxMesh_ym7cv")
+
+[node name="LobbyHaloShelfRightTrimEast" type="MeshInstance3D" parent="." unique_id=1682881090 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.77, 2.24, 0.85)
+mesh = SubResource("BoxMesh_78rhp")
+
+[node name="LobbyBannerLeftFrame" type="MeshInstance3D" parent="." unique_id=2108381466 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2.4, -3.6)
+mesh = SubResource("BoxMesh_a1uo6")
+
+[node name="LobbyBannerLeftArt" type="MeshInstance3D" parent="." unique_id=483330840 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2.4, -3.55)
+mesh = SubResource("BoxMesh_kfffu")
+
+[node name="LobbyBannerRightFrame" type="MeshInstance3D" parent="." unique_id=1789340783 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2.4, -3.2)
+mesh = SubResource("BoxMesh_v814d")
+
+[node name="LobbyBannerRightArt" type="MeshInstance3D" parent="." unique_id=696925661 groups=["DecorPlanters"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2.4, -3.15)
+mesh = SubResource("BoxMesh_73855")
+
+[node name="FountainBasin" type="MeshInstance3D" parent="." unique_id=1050362698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0)
+material_override = SubResource("StandardMaterial3D_vv2kp")
+mesh = SubResource("CylinderMesh_ebtm3")
+
+[node name="FountainDisk" type="MeshInstance3D" parent="." unique_id=97420160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0)
+material_override = SubResource("StandardMaterial3D_ww5oe")
+mesh = SubResource("CylinderMesh_qr3nr")
+
+[node name="FountainCore" type="MeshInstance3D" parent="." unique_id=898355326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 0)
+material_override = SubResource("StandardMaterial3D_urhyj")
+mesh = SubResource("PrismMesh_dfeh7")
+
+[node name="FountainWingLeft" type="MeshInstance3D" parent="." unique_id=2095371484]
+transform = Transform3D(0.92718387, -0.37460658, 0, 0.37460658, 0.92718387, 0, 0, 0, 1, -1.15, 1.7, 0.2)
+material_override = SubResource("StandardMaterial3D_urhyj")
+mesh = SubResource("PrismMesh_xt01t")
+
+[node name="FountainWingRight" type="MeshInstance3D" parent="." unique_id=320624253]
+transform = Transform3D(0.92718387, 0.37460658, 0, -0.37460658, 0.92718387, 0, 0, 0, 1, 1.15, 1.7, 0.2)
+material_override = SubResource("StandardMaterial3D_urhyj")
+mesh = SubResource("PrismMesh_y5vhy")

@@ -1,0 +1,38 @@
+﻿{
+    "source":  "Poly Haven",
+    "source_url":  "https://polyhaven.com/a/wooden_bookshelf_worn",
+    "license":  "CC0",
+    "downloaded_at":  "2026-06-05T23:05:17",
+    "name":  "Wooden Bookshelf Worn",
+    "description":  "Free 4K model of a worn wooden bookshelf with multiple shelves, distressed weathered grain, layered plywood edges, visible nail holes and rustic vintage finish.",
+    "categories":  [
+                       "furniture",
+                       "shelves",
+                       "collection: the_shed"
+                   ],
+    "tags":  [
+                 "old",
+                 "wooden",
+                 "wood",
+                 "worn",
+                 "garage",
+                 "shed",
+                 "rustic",
+                 "antique",
+                 "distressed",
+                 "aged",
+                 "weathered",
+                 "bookcase",
+                 "shelves",
+                 "carpentry",
+                 "vintage",
+                 "storage"
+             ],
+    "downloaded_files":  [
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\wooden_bookshelf_worn\\wooden_bookshelf_worn.bin",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\wooden_bookshelf_worn\\wooden_bookshelf_worn_1k.gltf",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\wooden_bookshelf_worn\\textures\\wooden_bookshelf_worn_arm_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\wooden_bookshelf_worn\\textures\\wooden_bookshelf_worn_diff_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\wooden_bookshelf_worn\\textures\\wooden_bookshelf_worn_nor_gl_1k.jpg"
+                         ]
+}

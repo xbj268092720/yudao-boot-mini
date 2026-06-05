@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/core/app/AppRoot.gd" id="1_qqw5g"]
+
+[node name="AppRoot" type="Node" unique_id=840725918]
+script = ExtResource("1_qqw5g")
+
+[node name="WorldContainer" type="Node3D" parent="." unique_id=1570523709]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=194454684]
+
+[node name="RootContainer" type="Control" parent="CanvasLayer" unique_id=766955291]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="RouteLabel" type="Label" parent="CanvasLayer" unique_id=1950877649]
+modulate = Color(0.93, 0.92, 1, 0.95)
+offset_left = 40.0
+offset_top = 48.0
+offset_right = 500.0
+offset_bottom = 112.0
+theme_override_font_sizes/font_size = 28
+text = "Current: login"
+
+[node name="Nav" type="HBoxContainer" parent="CanvasLayer" unique_id=1648896538]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = -164.0
+offset_right = 320.0
+offset_bottom = -52.0
+theme_override_constants/separation = 26
+alignment = 1
+
+[node name="Back" type="Button" parent="CanvasLayer/Nav" unique_id=349887388]
+custom_minimum_size = Vector2(190, 84)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Back"
+
+[node name="Home" type="Button" parent="CanvasLayer/Nav" unique_id=423893701]
+custom_minimum_size = Vector2(190, 84)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Home"
+
+[node name="Next" type="Button" parent="CanvasLayer/Nav" unique_id=2138350624]
+custom_minimum_size = Vector2(190, 84)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Next"

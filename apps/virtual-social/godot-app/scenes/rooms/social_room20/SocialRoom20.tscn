@@ -1,0 +1,340 @@
+[gd_scene format=3 uid="uid://cka8v8dkt5orp"]
+
+[ext_resource type="Script" uid="uid://bln3lt1hxrrix" path="res://src/scenes/rooms/social_room20/SocialRoom20V2.gd" id="1_djhs3"]
+
+[sub_resource type="Environment" id="Environment_bg"]
+background_mode = 2
+background_color = Color(0.0431373, 0.0509804, 0.176471, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.498039, 0.490196, 0.882353, 1)
+ambient_light_energy = 0.8
+glow_enabled = true
+glow_intensity = 0.7
+
+[sub_resource type="StandardMaterial3D" id="Material_floor_outer"]
+albedo_color = Color(0.341176, 0.337255, 0.690196, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="Mesh_floor_outer"]
+material = SubResource("Material_floor_outer")
+size = Vector3(14, 0.4, 10)
+
+[sub_resource type="StandardMaterial3D" id="Material_floor_inner"]
+albedo_color = Color(0.321569, 0.376471, 0.819608, 1)
+roughness = 0.6
+emission_enabled = true
+emission = Color(0.254902, 0.509804, 0.976471, 1)
+emission_energy_multiplier = 0.3
+
+[sub_resource type="BoxMesh" id="Mesh_floor_inner"]
+material = SubResource("Material_floor_inner")
+size = Vector3(12, 0.18, 8.2)
+
+[sub_resource type="StandardMaterial3D" id="Material_wall"]
+albedo_color = Color(0.733333, 0.682353, 0.929412, 1)
+roughness = 0.68
+
+[sub_resource type="BoxMesh" id="Mesh_wall_long"]
+material = SubResource("Material_wall")
+size = Vector3(4.2, 2.6, 0.35)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_short"]
+material = SubResource("Material_wall")
+size = Vector3(2.2, 2.6, 0.35)
+
+[sub_resource type="StandardMaterial3D" id="Material_stage"]
+albedo_color = Color(0.745098, 0.490196, 0.980392, 1)
+roughness = 0.32
+emission_enabled = true
+emission = Color(0.815686, 0.564706, 1, 1)
+emission_energy_multiplier = 0.9
+
+[sub_resource type="CylinderMesh" id="Mesh_stage_outer"]
+material = SubResource("Material_stage")
+top_radius = 1.8
+bottom_radius = 1.95
+height = 0.34
+
+[sub_resource type="StandardMaterial3D" id="Material_stage_top"]
+albedo_color = Color(0.945098, 0.854902, 1, 1)
+roughness = 0.22
+emission_enabled = true
+emission = Color(0.945098, 0.854902, 1, 1)
+emission_energy_multiplier = 0.8
+
+[sub_resource type="CylinderMesh" id="Mesh_stage_inner"]
+material = SubResource("Material_stage_top")
+top_radius = 1.18
+bottom_radius = 1.24
+height = 0.14
+
+[sub_resource type="StandardMaterial3D" id="Material_screen"]
+albedo_color = Color(0.14902, 0.137255, 0.352941, 1)
+metallic = 0.1
+roughness = 0.35
+emission_enabled = true
+emission = Color(0.462745, 0.254902, 0.901961, 1)
+emission_energy_multiplier = 0.5
+
+[sub_resource type="CylinderMesh" id="Mesh_speaker"]
+material = SubResource("Material_screen")
+top_radius = 0.32
+bottom_radius = 0.42
+height = 1.1
+
+[sub_resource type="BoxMesh" id="Mesh_console"]
+material = SubResource("Material_screen")
+size = Vector3(1.15, 0.9, 0.82)
+
+[sub_resource type="BoxMesh" id="Mesh_display"]
+material = SubResource("Material_screen")
+size = Vector3(0.28, 2.3, 1.8)
+
+[sub_resource type="StandardMaterial3D" id="Material_portal"]
+transparency = 1
+albedo_color = Color(0.701961, 0.898039, 1, 0.784314)
+roughness = 0.08
+emission_enabled = true
+emission = Color(0.678431, 0.909804, 1, 1)
+emission_energy_multiplier = 1.2
+
+[sub_resource type="StandardMaterial3D" id="Material_orange"]
+albedo_color = Color(0.898039, 0.611765, 0.415686, 1)
+roughness = 0.36
+
+[sub_resource type="StandardMaterial3D" id="Material_blue"]
+albedo_color = Color(0.486275, 0.54902, 0.972549, 1)
+roughness = 0.38
+
+[sub_resource type="StandardMaterial3D" id="Material_pink"]
+albedo_color = Color(0.890196, 0.482353, 0.733333, 1)
+roughness = 0.38
+
+[sub_resource type="StandardMaterial3D" id="Material_cyan"]
+albedo_color = Color(0.439216, 0.827451, 0.972549, 1)
+roughness = 0.34
+
+[sub_resource type="StandardMaterial3D" id="Material_gold"]
+albedo_color = Color(0.972549, 0.760784, 0.439216, 1)
+metallic = 0.35
+roughness = 0.32
+emission_enabled = true
+emission = Color(0.972549, 0.760784, 0.439216, 1)
+emission_energy_multiplier = 0.2
+
+[node name="SocialRoom20" type="Node3D" unique_id=1663459554]
+script = ExtResource("1_djhs3")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1299383793]
+environment = SubResource("Environment_bg")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=97736721]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 9.6, 15.4)
+current = true
+
+[node name="MoonLight" type="DirectionalLight3D" parent="." unique_id=387498025 groups=["AmbientDecor"]]
+transform = Transform3D(0.8480481, -0.4287137, 0.31147876, 0, 0.5877853, 0.809017, -0.52991927, -0.68608534, 0.49847022, 0, 0, 0)
+light_color = Color(0.85098, 0.839216, 1, 1)
+light_energy = 1.9
+shadow_enabled = true
+
+[node name="CenterGlow" type="OmniLight3D" parent="." unique_id=1864527927 groups=["AmbientDecor"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 0.4)
+light_color = Color(0.792157, 0.556863, 1, 1)
+light_energy = 4.0
+omni_range = 12.0
+
+[node name="DoorGlow" type="OmniLight3D" parent="." unique_id=163551296 groups=["EntryPortal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 4.3)
+light_color = Color(0.580392, 0.870588, 1, 1)
+light_energy = 2.5
+omni_range = 8.0
+
+[node name="RoomShell" type="Node3D" parent="." unique_id=683302985 groups=["AmbientDecor"]]
+
+[node name="FloorOuter" type="MeshInstance3D" parent="RoomShell" unique_id=1406027542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+mesh = SubResource("Mesh_floor_outer")
+
+[node name="FloorInner" type="MeshInstance3D" parent="RoomShell" unique_id=168418726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.01, -0.1)
+mesh = SubResource("Mesh_floor_inner")
+
+[node name="BackWall" type="MeshInstance3D" parent="RoomShell" unique_id=181931471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -4.45)
+mesh = SubResource("Mesh_wall_long")
+
+[node name="BackWallLeft" type="MeshInstance3D" parent="RoomShell" unique_id=1836483029]
+transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, -3.45, 1.2, -4.45)
+mesh = SubResource("Mesh_wall_short")
+
+[node name="BackWallRight" type="MeshInstance3D" parent="RoomShell" unique_id=1697556511]
+transform = Transform3D(0.90630776, 0, -0.42261827, 0, 1, 0, 0.42261827, 0, 0.90630776, 3.45, 1.2, -4.45)
+mesh = SubResource("Mesh_wall_short")
+
+[node name="LeftWall" type="MeshInstance3D" parent="RoomShell" unique_id=341690806]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.35, 1.2, -0.2)
+mesh = SubResource("Mesh_wall_long")
+
+[node name="RightWall" type="MeshInstance3D" parent="RoomShell" unique_id=165164781]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.35, 1.2, -0.2)
+mesh = SubResource("Mesh_wall_long")
+
+[node name="FrontLeftWall" type="MeshInstance3D" parent="RoomShell" unique_id=1332928533]
+transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, -4.25, 1.2, 4.45)
+mesh = SubResource("Mesh_wall_short")
+
+[node name="FrontRightWall" type="MeshInstance3D" parent="RoomShell" unique_id=1033549270]
+transform = Transform3D(0.9781476, 0, -0.2079117, 0, 1, 0, 0.2079117, 0, 0.9781476, 4.25, 1.2, 4.45)
+mesh = SubResource("Mesh_wall_short")
+
+[node name="Stage" type="Node3D" parent="." unique_id=572499927 groups=["StageZone"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0.2)
+
+[node name="StageOuter" type="MeshInstance3D" parent="Stage" unique_id=14614305 groups=["StageZone"]]
+mesh = SubResource("Mesh_stage_outer")
+
+[node name="StageInner" type="MeshInstance3D" parent="Stage" unique_id=42800450 groups=["StageZone"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
+mesh = SubResource("Mesh_stage_inner")
+
+[node name="MicStand" type="MeshInstance3D" parent="Stage" unique_id=290037600 groups=["StageZone"]]
+transform = Transform3D(0.12, 0, 0, 0, 0.85, 0, 0, 0, 0.12, 0, 0.78, 0)
+mesh = SubResource("Mesh_speaker")
+
+[node name="BackScreen" type="MeshInstance3D" parent="." unique_id=1723689243 groups=["BackDisplay"]]
+transform = Transform3D(2.5, 0, 0, 0, 1.4, 0, 0, 0, 0.55, 0, 2.25, -3.85)
+mesh = SubResource("Mesh_console")
+
+[node name="SpeakerLeft" type="MeshInstance3D" parent="." unique_id=1281702057 groups=["BackDisplay"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.05, 0.7, -3.45)
+mesh = SubResource("Mesh_speaker")
+
+[node name="SpeakerRight" type="MeshInstance3D" parent="." unique_id=1440337171 groups=["BackDisplay"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.05, 0.7, -3.45)
+mesh = SubResource("Mesh_speaker")
+
+[node name="FeaturePods" type="Node3D" parent="." unique_id=164233869 groups=["AmbientDecor"]]
+
+[node name="Jukebox" type="MeshInstance3D" parent="FeaturePods" unique_id=1193676664 groups=["MusicCorner"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.45, 0.45, -2.35)
+mesh = SubResource("Mesh_console")
+
+[node name="GiftDisplay" type="MeshInstance3D" parent="FeaturePods" unique_id=1319238640 groups=["GiftShowcase"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, 0.7, -2.35)
+mesh = SubResource("Mesh_display")
+
+[node name="GameDesk" type="MeshInstance3D" parent="FeaturePods" unique_id=14733813 groups=["GameCorner"]]
+transform = Transform3D(0.9, 0, 0, 0, 0.78, 0, 0, 0, 0.8, 4.9, 0.45, 0.15)
+mesh = SubResource("Mesh_console")
+
+[node name="GuildWall" type="MeshInstance3D" parent="FeaturePods" unique_id=94720924 groups=["GiftShowcase"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.45, 1.1, 2.85)
+mesh = SubResource("Mesh_display")
+
+[node name="Portal" type="MeshInstance3D" parent="FeaturePods" unique_id=430775146 groups=["EntryPortal"]]
+transform = Transform3D(1.2, 0, 0, 0, 1.4, 0, 0, 0, 0.35, 0, 0.76, 4.55)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_portal")
+
+[node name="SeatingRing" type="Node3D" parent="." unique_id=1345119773 groups=["SofaRing"]]
+
+[node name="SofaNorth" type="Node3D" parent="SeatingRing" unique_id=1217649795 groups=["SofaRing"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.25)
+
+[node name="Seat" type="MeshInstance3D" parent="SeatingRing/SofaNorth" unique_id=661363839]
+transform = Transform3D(1.15, 0, 0, 0, 0.42, 0, 0, 0, 0.95, 0, 0.28, 0)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_orange")
+
+[node name="Back" type="MeshInstance3D" parent="SeatingRing/SofaNorth" unique_id=1530716623]
+transform = Transform3D(1.15, 0, 0, 0, 0.38, 0, 0, 0, 0.22, 0, 0.72, -0.32)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_orange")
+
+[node name="SofaNorthEast" type="Node3D" parent="SeatingRing" unique_id=1575648474 groups=["SofaRing"]]
+transform = Transform3D(0.6156615, 0, -0.7880107, 0, 1, 0, 0.7880107, 0, 0.6156615, 2.95, 0, -1.05)
+
+[node name="Seat" type="MeshInstance3D" parent="SeatingRing/SofaNorthEast" unique_id=747622599]
+transform = Transform3D(1.15, 0, 0, 0, 0.42, 0, 0, 0, 0.95, 0, 0.28, 0)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_blue")
+
+[node name="Back" type="MeshInstance3D" parent="SeatingRing/SofaNorthEast" unique_id=892107533]
+transform = Transform3D(1.15, 0, 0, 0, 0.38, 0, 0, 0, 0.22, 0, 0.72, -0.32)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_blue")
+
+[node name="SofaSouthEast" type="Node3D" parent="SeatingRing" unique_id=2067026347 groups=["SofaRing"]]
+transform = Transform3D(-0.30901694, 0, -0.95105654, 0, 1, 0, 0.95105654, 0, -0.30901694, 3.25, 0, 1.9)
+
+[node name="Seat" type="MeshInstance3D" parent="SeatingRing/SofaSouthEast" unique_id=490171847]
+transform = Transform3D(1.2, 0, 0, 0, 0.42, 0, 0, 0, 0.95, 0, 0.28, 0)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_pink")
+
+[node name="Back" type="MeshInstance3D" parent="SeatingRing/SofaSouthEast" unique_id=1404634245]
+transform = Transform3D(1.2, 0, 0, 0, 0.38, 0, 0, 0, 0.22, 0, 0.72, -0.32)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_pink")
+
+[node name="SofaSouth" type="Node3D" parent="SeatingRing" unique_id=1047408339 groups=["SofaRing"]]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 2.95)
+
+[node name="Seat" type="MeshInstance3D" parent="SeatingRing/SofaSouth" unique_id=1079484622]
+transform = Transform3D(1.25, 0, 0, 0, 0.42, 0, 0, 0, 0.95, 0, 0.28, 0)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_cyan")
+
+[node name="Back" type="MeshInstance3D" parent="SeatingRing/SofaSouth" unique_id=1486818457]
+transform = Transform3D(1.25, 0, 0, 0, 0.38, 0, 0, 0, 0.22, 0, 0.72, -0.32)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_cyan")
+
+[node name="SofaSouthWest" type="Node3D" parent="SeatingRing" unique_id=1755358059 groups=["SofaRing"]]
+transform = Transform3D(-0.3746066, 0, 0.92718387, 0, 1, 0, -0.92718387, 0, -0.3746066, -3.25, 0, 1.85)
+
+[node name="Seat" type="MeshInstance3D" parent="SeatingRing/SofaSouthWest" unique_id=60021539]
+transform = Transform3D(1.15, 0, 0, 0, 0.42, 0, 0, 0, 0.95, 0, 0.28, 0)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_blue")
+
+[node name="Back" type="MeshInstance3D" parent="SeatingRing/SofaSouthWest" unique_id=1371321918]
+transform = Transform3D(1.15, 0, 0, 0, 0.38, 0, 0, 0, 0.22, 0, 0.72, -0.32)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_blue")
+
+[node name="SofaNorthWest" type="Node3D" parent="SeatingRing" unique_id=458218339 groups=["SofaRing"]]
+transform = Transform3D(0.5877853, 0, 0.809017, 0, 1, 0, -0.809017, 0, 0.5877853, -2.95, 0, -1.05)
+
+[node name="Seat" type="MeshInstance3D" parent="SeatingRing/SofaNorthWest" unique_id=2113519036]
+transform = Transform3D(1.15, 0, 0, 0, 0.42, 0, 0, 0, 0.95, 0, 0.28, 0)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_pink")
+
+[node name="Back" type="MeshInstance3D" parent="SeatingRing/SofaNorthWest" unique_id=1019177948]
+transform = Transform3D(1.15, 0, 0, 0, 0.38, 0, 0, 0, 0.22, 0, 0.72, -0.32)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_pink")
+
+[node name="Decor" type="Node3D" parent="." unique_id=1286255875 groups=["AmbientDecor"]]
+
+[node name="TrophyStandA" type="MeshInstance3D" parent="Decor" unique_id=1717586015 groups=["GiftShowcase"]]
+transform = Transform3D(0.18, 0, 0, 0, 0.18, 0, 0, 0, 0.18, 4.35, 1.38, -1.65)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_gold")
+
+[node name="TrophyStandB" type="MeshInstance3D" parent="Decor" unique_id=55851581 groups=["GiftShowcase"]]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 4.75, 1.22, -2)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_gold")
+
+[node name="LampLeft" type="MeshInstance3D" parent="Decor" unique_id=1103498039 groups=["AmbientDecor"]]
+transform = Transform3D(0.12, 0, 0, 0, 0.55, 0, 0, 0, 0.12, -1.65, 0.35, 1.85)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_stage_top")
+
+[node name="LampRight" type="MeshInstance3D" parent="Decor" unique_id=1702713870 groups=["AmbientDecor"]]
+transform = Transform3D(0.12, 0, 0, 0, 0.55, 0, 0, 0, 0.12, 1.65, 0.35, 1.85)
+mesh = SubResource("Mesh_console")
+surface_material_override/0 = SubResource("Material_stage_top")

@@ -1,0 +1,33 @@
+﻿{
+    "source":  "Poly Haven",
+    "source_url":  "https://polyhaven.com/a/modern_arm_chair_01",
+    "license":  "CC0",
+    "downloaded_at":  "2026-06-05T23:05:07",
+    "name":  "Modern Arm Chair 01",
+    "description":  "Free 8K model, modern wooden armchair with warm oak frame and plush black leather cushions - contemporary lounge styling with clean lines and wear detailing.",
+    "categories":  [
+                       "furniture",
+                       "seating",
+                       "office"
+                   ],
+    "tags":  [
+                 "wood",
+                 "leather",
+                 "fancy",
+                 "modern",
+                 "chair",
+                 "contemporary",
+                 "wooden",
+                 "lounge"
+             ],
+    "downloaded_files":  [
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\modern_arm_chair_01\\modern_arm_chair_01.bin",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\modern_arm_chair_01\\modern_arm_chair_01_1k.gltf",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\modern_arm_chair_01\\textures\\modern_arm_chair_01_legs_arm_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\modern_arm_chair_01\\textures\\modern_arm_chair_01_legs_diff_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\modern_arm_chair_01\\textures\\modern_arm_chair_01_legs_nor_gl_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\modern_arm_chair_01\\textures\\modern_arm_chair_01_pillow_arm_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\modern_arm_chair_01\\textures\\modern_arm_chair_01_pillow_diff_1k.jpg",
+                             "C:\\idea\\workspace\\xbj268092720\\yudao-boot-mini\\apps\\virtual-social\\godot-app\\assets\\third_party\\polyhaven\\modern_arm_chair_01\\textures\\modern_arm_chair_01_pillow_nor_gl_1k.jpg"
+                         ]
+}

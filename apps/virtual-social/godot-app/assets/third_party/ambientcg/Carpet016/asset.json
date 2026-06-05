@@ -1,0 +1,31 @@
+{
+  "source": "ambientCG",
+  "source_url": "https://ambientcg.com/a/Carpet016",
+  "license": "CC0",
+  "downloaded_at": "2026-06-05T23:05:21",
+  "name": "Carpet 016",
+  "description": "Carpet material for lounge / CP room floor accents.",
+  "tags": [
+    "beige",
+    "carpet",
+    "fabric",
+    "floor",
+    "soft",
+    "white",
+    "wool"
+  ],
+  "downloaded_files": [
+    "Carpet016.png",
+    "Carpet016_1K-JPG.zip",
+    "Carpet016_1K-JPG_AmbientOcclusion.jpg",
+    "Carpet016_1K-JPG_Color.jpg",
+    "Carpet016_1K-JPG_Displacement.jpg",
+    "Carpet016_1K-JPG_NormalDX.jpg",
+    "Carpet016_1K-JPG_NormalGL.jpg",
+    "Carpet016_1K-JPG_Roughness.jpg",
+    "Carpet016_1K-JPG.blend",
+    "Carpet016_1K-JPG.mtlx",
+    "Carpet016_1K-JPG.tres",
+    "Carpet016_1K-JPG.usdc"
+  ]
+}
